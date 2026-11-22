@@ -372,7 +372,22 @@
 /* Video poster: a designed poster image (portrait or wide) that the Vimeo player replaces when clicked (site.js). */
 .video-poster {
   display: block;
+  position: relative;
   border-radius: 22px;
+}
+/* Play button: the same orange icon as the other videos, placed over the laptop in the poster
+   (--play-x / --play-y are set on the icon, as a share of the poster's width and height). */
+.video-poster .video-poster__icon {
+  position: absolute;
+  left: var(--play-x, 50%);
+  top: var(--play-y, 50%);
+  width: 72px !important;
+  height: 72px !important;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.45));
+}
+.video-poster:hover .video-poster__icon {
+  transform: translate(-50%, -50%) scale(1.06);
 }
 .video-poster img {
   transition: transform 160ms ease;

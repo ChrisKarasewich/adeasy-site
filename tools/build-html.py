@@ -302,7 +302,7 @@ LATEST_POSTS_SKIP = {"success-stories", "marketing-systems-assessment", "online-
 # CTA poster there is a plain link up to the hero video instead of a player (one video per page).
 CTA_POSTER_PAGES = {"online-visibility-audit"}
 CTA_POSTER_LINK = (
-    '<a href="#hero" style="display: block" aria-label="Watch the 30-second demo at the top of this page">'
+    '<a class="video-poster" href="#hero" aria-label="Watch the 30-second demo at the top of this page">'
 )
 
 
