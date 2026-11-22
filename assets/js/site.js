@@ -281,6 +281,23 @@
     });
   }
 
+  /* ---- Video posters (a portrait or wide image): the Vimeo player replaces the poster when clicked ---- */
+  document.querySelectorAll(".video-poster[data-vimeo]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (document.documentElement.hasAttribute("data-demo")) return; // review copy: open on Vimeo instead
+      e.preventDefault();
+      var box = document.createElement("div");
+      box.style.cssText = "position:relative;padding:56.25% 0 0;border-radius:22px;overflow:hidden;background:#121836";
+      var f = document.createElement("iframe");
+      f.src = "https://player.vimeo.com/video/" + a.getAttribute("data-vimeo") + "?autoplay=1&badge=0&autopause=0";
+      f.title = a.getAttribute("data-title") || "Video";
+      f.allow = "autoplay; fullscreen; picture-in-picture";
+      f.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0";
+      box.appendChild(f);
+      a.replaceWith(box);
+    });
+  });
+
   /* ---- Vimeo videos load the player only when someone clicks play ---- */
   document.querySelectorAll(".video-facade[data-vimeo]").forEach(function (a) {
     a.addEventListener("click", function (e) {

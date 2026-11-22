@@ -30,6 +30,7 @@ PAGES = [
     ("/careers", "careers", "resources", "page", "/"),
     ("/client-photo-gallery", "client-photo-gallery", "resources", "page", "/"),
     ("/contact", "contact", "contact", "contact", "/"),
+    ("/online-visibility-audit", "online-visibility-audit", "resources", "service", "/"),
     ("/marketing-systems-assessment", "marketing-systems-assessment", "resources", "service", "/"),
     ("/thank-you", "thank-you", "", "utility", "/"),
     ("/call-booked", "call-booked", "", "utility", "/"),

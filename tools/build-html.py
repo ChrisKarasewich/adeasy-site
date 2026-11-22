@@ -143,7 +143,8 @@ def schema_for(p, page_soup):
         "founder": {"@type": "Person", "@id": C.SITE + "/about#chris-karasewich", "name": C.ORG["founder"],
                     "jobTitle": "Founder and President", "sameAs": [C.ORG["founder_linkedin"]]},
         "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
-        "description": SEO["/"]["description"],
+        # the company sentence; the homepage meta description now leads with the Online Visibility Audit
+        "description": SEO["/"].get("orgDescription", SEO["/"]["description"]),
         "sameAs": C.ORG["sameAs"],
     }
     if p["url"] == "/":
@@ -295,7 +296,25 @@ def build_critical():
 # "News & Resources" strip: sits under the assessment CTA (or above the footer where there is no CTA).
 # Shows the first three cards in _source/pages/resources.html, so a new post at the top of that grid
 # appears here on the next build. Not shown on blog posts or on these pages:
-LATEST_POSTS_SKIP = {"success-stories", "marketing-systems-assessment", "contact", "resources"}
+LATEST_POSTS_SKIP = {"success-stories", "marketing-systems-assessment", "online-visibility-audit", "contact", "resources"}
+
+# The closing CTA shows the audit demo video. These pages already show the video in their hero, so the
+# CTA poster there is a plain link up to the hero video instead of a player (one video per page).
+CTA_POSTER_PAGES = {"online-visibility-audit"}
+CTA_POSTER_LINK = (
+    '<a href="#hero" style="display: block" aria-label="Watch the 30-second demo at the top of this page">'
+)
+
+
+def cta_html(name):
+    cta = PARTIAL("cta-assessment.html")
+    if name in CTA_POSTER_PAGES:
+        cta, n = re.subn(r'<a\s+class="video-poster"[^>]*>', CTA_POSTER_LINK, cta)
+        if n != 2:
+            raise SystemExit("cta-assessment.html: expected two video posters")
+    return cta
+
+
 _LATEST = None
 
 
@@ -323,7 +342,7 @@ def build_page(p, demo):
     hdr = PARTIAL("header.html")
     if p["nav"]:
         hdr = hdr.replace(f'class="nav-link" data-nav="{p["nav"]}"', f'class="nav-link is-active" data-nav="{p["nav"]}"')
-    footer = ("<!-- PARTIAL: assessment CTA. Edit _source/partials/cta-assessment.html, not here -->\n" + PARTIAL("cta-assessment.html")
+    footer = ("<!-- PARTIAL: closing CTA. Edit _source/partials/cta-assessment.html, not here -->\n" + cta_html(name)
               if m["cta"] else "")
     if p["type"] != "post" and name not in LATEST_POSTS_SKIP:
         footer += "<!-- PARTIAL: latest posts. Edit _source/partials/latest-posts.html, not here -->\n" + latest_posts_html()
@@ -337,8 +356,10 @@ def build_page(p, demo):
     # images
     hero = None
     for i, img in enumerate(main.find_all("img")):
-        mm = picture(img, eager=(i == 0 and p["type"] != "post" or (i == 0 and p["type"] == "post")))
-        if i == 0 and mm and not mm.get("svg"):
+        # data-below-fold: the page's first image is not its hero (e.g. the hero is a video), so load it lazily
+        below = img.attrs.pop("data-below-fold", None) is not None
+        mm = picture(img, eager=(i == 0 and not below))
+        if i == 0 and mm and not mm.get("svg") and not below:
             hero = mm
     for img in doc.select("header img, footer img, #marketing-assessment img, [id^=marketing-assessment] img"):
         if img.find_parent("picture") is None:

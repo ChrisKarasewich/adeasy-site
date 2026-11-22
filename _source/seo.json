@@ -1,9 +1,10 @@
 {
  "/": {
   "title": "Marketing Leadership for Home-Service Brands | AdEasy",
-  "description": "AdEasy provides marketing leadership for growing home-service brands across Canada and the U.S. Your outsourced CMO, with a team of builders behind you.",
+  "description": "See where your home-service business ranks against local competitors and what to fix first. Marketing leadership for growing home-service brands, from AdEasy.",
+  "orgDescription": "AdEasy provides marketing leadership for growing home-service brands across Canada and the U.S. Your outsourced CMO, with a team of builders behind you.",
   "crumb": "Home",
-  "h1": "More Qualified Customers. Less Marketing to Manage.",
+  "h1": "See Where You Rank. Know What to Fix First.",
   "og": "/assets/img/og/home-og-2026.jpg",
   "ogAlt": "Home-service technician with a clipboard reviewing a job with a homeowner in a kitchen",
   "heroImage": "/assets/img/home-service-owner-with-technician.jpg"
@@ -28,7 +29,7 @@
  },
  "/who-we-help/plumbing-and-drain": {
   "title": "Plumbing and Drain Marketing that Books Jobs | AdEasy",
-  "description": "AdEasy helps growing plumbing and drain businesses get more qualified calls and see which campaigns turn into booked jobs. Start with a free assessment.",
+  "description": "AdEasy helps growing plumbing and drain businesses get more qualified calls and see which campaigns turn into booked jobs. Start with a call.",
   "crumb": "Plumbing and Drain",
   "h1": "Marketing That Helps Plumbing Businesses Book More Jobs. Plumbing Marketing That Books More Jobs.",
   "og": "/assets/img/og/plumbing-and-drain-og.jpg",
@@ -245,6 +246,15 @@
   "og": "/assets/img/og/contact-og.jpg",
   "ogAlt": "Have a Question? We’re Easy to Reach.",
   "heroImage": "/assets/img/icons/icon-phone-navy.png"
+ },
+ "/online-visibility-audit": {
+  "title": "Free Online Visibility Audit | AdEasy",
+  "description": "See where your home-service company ranks on Google, how you compare with your competitors and what to fix first. Free when you book a call with AdEasy.",
+  "crumb": "Online Visibility Audit",
+  "h1": "How Customers See You Online. And What to Fix First.",
+  "og": "/assets/img/og/online-visibility-audit-og.jpg",
+  "ogAlt": "Sample Online Visibility Audit report showing a score of 58 out of 100 and a rank of 6th of 11",
+  "heroImage": "/assets/img/online-visibility-audit-report.jpg"
  },
  "/marketing-systems-assessment": {
   "title": "Free Marketing Assessment for Home Services | AdEasy",

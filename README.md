@@ -23,7 +23,7 @@ assets/img/                   images (fallback JPG/PNG), named per the naming ru
 assets/img/opt/               generated AVIF and WebP; never edit by hand
 assets/img/og/                1200 x 630 social sharing images
 _source/pages/                the body of each page (what you edit)
-_source/partials/             header, footer and the assessment CTA, shared by every page
+_source/partials/             header, footer and the closing “Let’s Talk Shop” CTA (cta-assessment.html), shared by every page
 _source/img/                  original images (not deployed)
 _source/seo.json              each page's title, description, social image and breadcrumb name
 _source/redirect-map.csv      every old URL and where it goes (source for _redirects)

@@ -101,6 +101,10 @@
   img.img-hero-owner {
     border-radius: 22px !important;
   }
+  img.img-hero-audit {
+    aspect-ratio: 720 / 640 !important;
+    height: auto !important;
+  }
   img.img-ad-narrow {
     width: 56% !important;
     margin-left: auto !important;
@@ -364,6 +368,36 @@
 .video-facade:focus-visible {
   outline: 3px solid var(--orange-500);
   outline-offset: -3px;
+}
+/* Video poster: a designed poster image (portrait or wide) that the Vimeo player replaces when clicked (site.js). */
+.video-poster {
+  display: block;
+  border-radius: 22px;
+}
+.video-poster img {
+  transition: transform 160ms ease;
+}
+.video-poster:hover img {
+  transform: translateY(-3px);
+}
+.video-poster:focus-visible {
+  outline: 3px solid var(--orange-500);
+  outline-offset: 3px;
+}
+/* Closing CTA: the portrait poster sits beside the steps on desktop; once the two columns stack
+   (below 1120px) the wide poster shows above the title instead. */
+.cta-media--mobile {
+  display: none;
+}
+@media (max-width: 1119px) {
+  .cta-media--mobile {
+    display: block;
+    max-width: 600px;
+    margin: 0 0 clamp(28px, 6vw, 40px);
+  }
+  .cta-media--desktop {
+    display: none;
+  }
 }
 /* Poster version: the video's own Vimeo thumbnail fills the frame, play button on top. */
 .video-facade--poster {

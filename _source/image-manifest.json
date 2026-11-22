@@ -3640,5 +3640,98 @@
   "fallback": "blog-local-seo.jpg",
   "d": 1040,
   "m": 371
+ },
+ "homepage-hero-audit-desktop.jpg": {
+  "w": 1040,
+  "h": 1392,
+  "variants": [
+   {
+    "w": 1040,
+    "fallback": "homepage-hero-audit-desktop.jpg",
+    "avif": "opt/homepage-hero-audit-desktop-1040.avif",
+    "webp": "opt/homepage-hero-audit-desktop-1040.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "homepage-hero-audit-desktop-742.jpg",
+    "avif": "opt/homepage-hero-audit-desktop-742.avif",
+    "webp": "opt/homepage-hero-audit-desktop-742.webp"
+   }
+  ],
+  "fallback": "homepage-hero-audit-desktop.jpg",
+  "d": 520,
+  "m": 371
+ },
+ "homepage-hero-audit-mobile.jpg": {
+  "w": 1280,
+  "h": 1138,
+  "variants": [
+   {
+    "w": 1280,
+    "fallback": "homepage-hero-audit-mobile.jpg",
+    "avif": "opt/homepage-hero-audit-mobile-1280.avif",
+    "webp": "opt/homepage-hero-audit-mobile-1280.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "homepage-hero-audit-mobile-742.jpg",
+    "avif": "opt/homepage-hero-audit-mobile-742.avif",
+    "webp": "opt/homepage-hero-audit-mobile-742.webp"
+   }
+  ],
+  "fallback": "homepage-hero-audit-mobile.jpg",
+  "d": 640,
+  "m": 371
+ },
+ "online-visibility-audit-report.jpg": {
+  "w": 1040,
+  "h": 1124,
+  "variants": [
+   {
+    "w": 1040,
+    "fallback": "online-visibility-audit-report.jpg",
+    "avif": "opt/online-visibility-audit-report-1040.avif",
+    "webp": "opt/online-visibility-audit-report-1040.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "online-visibility-audit-report-742.jpg",
+    "avif": "opt/online-visibility-audit-report-742.avif",
+    "webp": "opt/online-visibility-audit-report-742.webp"
+   }
+  ],
+  "fallback": "online-visibility-audit-report.jpg",
+  "d": 520,
+  "m": 371
+ },
+ "online-visibility-audit-video-poster-portrait.jpg": {
+  "w": 714,
+  "h": 956,
+  "variants": [
+   {
+    "w": 714,
+    "fallback": "online-visibility-audit-video-poster-portrait.jpg",
+    "avif": "opt/online-visibility-audit-video-poster-portrait-714.avif",
+    "webp": "opt/online-visibility-audit-video-poster-portrait-714.webp"
+   }
+  ],
+  "fallback": "online-visibility-audit-video-poster-portrait.jpg",
+  "d": 600,
+  "m": 371
+ },
+ "online-visibility-audit-video-poster-wide.jpg": {
+  "w": 1200,
+  "h": 675,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "online-visibility-audit-video-poster-wide.jpg",
+    "avif": "opt/online-visibility-audit-video-poster-wide-1200.avif",
+    "webp": "opt/online-visibility-audit-video-poster-wide-1200.webp"
+   }
+  ],
+  "fallback": "online-visibility-audit-video-poster-wide.jpg",
+  "d": 600,
+  "m": 600
  }
 }

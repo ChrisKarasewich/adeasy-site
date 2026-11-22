@@ -23,6 +23,16 @@ ALLOWED_ORPHANS = {"robots.txt", "sitemap.xml", "llms.txt", "404.html", "_redire
                    ".assetsignore", "site.webmanifest", "favicon.ico", "favicon.svg", "apple-touch-icon.png",
                    "icon-192.png", "icon-512.png", "README.md", "CHANGELOG.md", ".prettierrc", ".gitignore",
                    "blocks.css"}  # blocks.css is inlined into every page head by build-html.py
+# Images no page uses any more, kept on purpose (Nov 2026: the old homepage hero photos and the old
+# closing-section photo, replaced by the Online Visibility Audit images and video).
+RETIRED_IMAGES = {
+    "assets/img/assessment-report-owner.jpg", "assets/img/assessment-report-owner-742.jpg",
+    "assets/img/opt/assessment-report-owner-956.avif", "assets/img/opt/assessment-report-owner-956.webp",
+    "assets/img/opt/assessment-report-owner-742.avif", "assets/img/opt/assessment-report-owner-742.webp",
+    "assets/img/home-service-owner-with-technician.jpg", "assets/img/home-service-owner-with-technician-wide.jpg",
+    "assets/img/opt/home-service-owner-with-technician-858.avif", "assets/img/opt/home-service-owner-with-technician-858.webp",
+    "assets/img/opt/home-service-owner-with-technician-wide-658.avif", "assets/img/opt/home-service-owner-with-technician-wide-658.webp",
+}
 SKIP_DIRS = {"tools", "_source", ".git"}
 PLACEHOLDERS = re.compile(r"GTM-X{4,}|555-|example\.com|lorem|TODO|XXXX|Placeholder ·", re.I)
 GOOD_TEL = {"tel:+12048094978"}
@@ -146,7 +156,7 @@ def main():
             else:
                 bad(f, f"og image missing {m}")
     for f in sorted(files - referenced):
-        if os.path.basename(f) not in ALLOWED_ORPHANS and f not in ALLOWED_ORPHANS:
+        if os.path.basename(f) not in ALLOWED_ORPHANS and f not in ALLOWED_ORPHANS and f not in RETIRED_IMAGES:
             bad(f, "file is not used by any page")
     print(f"{len(html_files)} pages, {len(files)} files checked")
     if problems:

@@ -818,5 +818,25 @@
  "blog-local-seo.jpg": {
   "d": 1040,
   "m": 371
+ },
+ "homepage-hero-audit-desktop.jpg": {
+  "d": 520,
+  "m": 371
+ },
+ "homepage-hero-audit-mobile.jpg": {
+  "d": 640,
+  "m": 371
+ },
+ "online-visibility-audit-report.jpg": {
+  "d": 520,
+  "m": 371
+ },
+ "online-visibility-audit-video-poster-portrait.jpg": {
+  "d": 600,
+  "m": 371
+ },
+ "online-visibility-audit-video-poster-wide.jpg": {
+  "d": 600,
+  "m": 600
  }
 }
