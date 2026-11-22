@@ -42,6 +42,20 @@
   filter: none;
   opacity: 1;
 }
+/* Hero: on wide screens the copy and the image sit together as one centred group, so the smaller
+   hero image is not stranded at the far right edge. */
+@media (min-width: 1240px) {
+  .hero__inner.home-hero-tight {
+    justify-content: center;
+    gap: clamp(64px, 6vw, 96px);
+  }
+  .home-hero-tight > .split__main {
+    flex: 0 1 700px;
+  }
+  .home-hero-tight > :last-child {
+    margin: 0 !important; /* the image column's auto margins would push it back to the right */
+  }
+}
 .home-hv-1:hover {
   background: #fcf2e6 !important;
   border-color: #c44908 !important;
