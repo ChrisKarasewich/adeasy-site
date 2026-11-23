@@ -2,11 +2,11 @@
  "home": {
   "url": "/",
   "title": "Marketing Leadership for Home-Service Brands | AdEasy",
-  "description": "See where your home-service business ranks against local competitors and what to fix first. Marketing leadership for growing home-service brands, from AdEasy.",
+  "description": "AdEasy provides marketing leadership for growing home-service brands across Canada and the U.S. Your outsourced CMO, with a team of builders behind you.",
   "cta": true,
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/home-service-owner-with-technician.png",
-  "h1": "See Where You Rank. Know What to Fix First."
+  "h1": "More Qualified Customers. Less Marketing to Manage."
  },
  "what-we-do": {
   "url": "/what-we-do",
@@ -249,7 +249,7 @@
   "cta": true,
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/online-visibility-audit-report.jpg",
-  "h1": "How Customers See You Online. And What to Fix First."
+  "h1": "See Where You Rank. Know What to Fix First."
  },
  "marketing-systems-assessment": {
   "url": "/marketing-systems-assessment",
