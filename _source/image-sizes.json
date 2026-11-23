@@ -838,5 +838,29 @@
  "online-visibility-audit-video-poster-wide.jpg": {
   "d": 600,
   "m": 600
+ },
+ "blog-web-company.jpg": {
+  "d": 1040,
+  "m": 371
+ },
+ "blog-trades-specialist.jpg": {
+  "d": 1040,
+  "m": 371
+ },
+ "blog-plumbing-playbook.jpg": {
+  "d": 1040,
+  "m": 371
+ },
+ "blog-choose-partner.jpg": {
+  "d": 1040,
+  "m": 371
+ },
+ "blog-marketing-audit.jpg": {
+  "d": 1040,
+  "m": 371
+ },
+ "blog-free-audit.jpg": {
+  "d": 1040,
+  "m": 371
  }
 }

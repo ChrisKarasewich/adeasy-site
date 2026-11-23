@@ -3733,5 +3733,131 @@
   "fallback": "online-visibility-audit-video-poster-wide.jpg",
   "d": 600,
   "m": 600
+ },
+ "blog-choose-partner.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-choose-partner.jpg",
+    "avif": "opt/blog-choose-partner-1200.avif",
+    "webp": "opt/blog-choose-partner-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-choose-partner-742.jpg",
+    "avif": "opt/blog-choose-partner-742.avif",
+    "webp": "opt/blog-choose-partner-742.webp"
+   }
+  ],
+  "fallback": "blog-choose-partner.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-free-audit.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-free-audit.jpg",
+    "avif": "opt/blog-free-audit-1200.avif",
+    "webp": "opt/blog-free-audit-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-free-audit-742.jpg",
+    "avif": "opt/blog-free-audit-742.avif",
+    "webp": "opt/blog-free-audit-742.webp"
+   }
+  ],
+  "fallback": "blog-free-audit.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-marketing-audit.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-marketing-audit.jpg",
+    "avif": "opt/blog-marketing-audit-1200.avif",
+    "webp": "opt/blog-marketing-audit-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-marketing-audit-742.jpg",
+    "avif": "opt/blog-marketing-audit-742.avif",
+    "webp": "opt/blog-marketing-audit-742.webp"
+   }
+  ],
+  "fallback": "blog-marketing-audit.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-plumbing-playbook.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-plumbing-playbook.jpg",
+    "avif": "opt/blog-plumbing-playbook-1200.avif",
+    "webp": "opt/blog-plumbing-playbook-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-plumbing-playbook-742.jpg",
+    "avif": "opt/blog-plumbing-playbook-742.avif",
+    "webp": "opt/blog-plumbing-playbook-742.webp"
+   }
+  ],
+  "fallback": "blog-plumbing-playbook.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-trades-specialist.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-trades-specialist.jpg",
+    "avif": "opt/blog-trades-specialist-1200.avif",
+    "webp": "opt/blog-trades-specialist-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-trades-specialist-742.jpg",
+    "avif": "opt/blog-trades-specialist-742.avif",
+    "webp": "opt/blog-trades-specialist-742.webp"
+   }
+  ],
+  "fallback": "blog-trades-specialist.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-web-company.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-web-company.jpg",
+    "avif": "opt/blog-web-company-1200.avif",
+    "webp": "opt/blog-web-company-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-web-company-742.jpg",
+    "avif": "opt/blog-web-company-742.avif",
+    "webp": "opt/blog-web-company-742.webp"
+   }
+  ],
+  "fallback": "blog-web-company.jpg",
+  "d": 1040,
+  "m": 371
  }
 }
