@@ -503,6 +503,15 @@
   "heroImage": "/assets/img/blog-word-of-mouth-photo.jpg",
   "h1": "We Rely Too Much on Word of Mouth: How Home-Service Companies Get More Consistent Work"
  },
+ "post-cmo-agency-inhouse": {
+  "url": "/outsourced-cmo-vs-agency-vs-in-house-marketing",
+  "title": "Outsourced CMO vs Agency vs In-House Marketing | AdEasy",
+  "description": "Outsourced CMO, marketing agency or in-house marketing manager? How the three compare on cost, accountability and fit for plumbing, HVAC and electrical companies.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-cmo-agency-inhouse.jpg",
+  "h1": "Outsourced CMO vs Marketing Agency vs In-House Marketing Manager: What Fits a Growing Home-Service Company?"
+ },
  "post-free-audit": {
   "url": "/what-a-free-marketing-audit-should-cover",
   "title": "What a Free Marketing Audit Should Cover for Trades | AdEasy",

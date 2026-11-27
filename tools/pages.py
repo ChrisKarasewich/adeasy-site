@@ -44,6 +44,7 @@ PAGES = [
     ("/portfolio/ac-fact-or-fiction-campaign", "post-ac-fact-or-fiction", "results", "post", "/resources"),
     ("/portfolio/window-grants-campaign-earns-140k-lead-generation-campaign", "post-window-grants", "results", "post", "/resources"),
     ("/portfolio/polar-windows-5-signs-facebook-lead-generation-campaign", "post-polar-5-signs", "results", "post", "/resources"),
+    ("/outsourced-cmo-vs-agency-vs-in-house-marketing", "post-cmo-agency-inhouse", "resources", "post", "/resources"),
     ("/what-a-free-marketing-audit-should-cover", "post-free-audit", "resources", "post", "/resources"),
     ("/how-to-audit-home-service-marketing", "post-marketing-audit", "resources", "post", "/resources"),
     ("/how-to-choose-a-marketing-partner-home-service", "post-choose-partner", "resources", "post", "/resources"),

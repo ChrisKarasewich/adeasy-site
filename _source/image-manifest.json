@@ -3859,5 +3859,26 @@
   "fallback": "blog-web-company.jpg",
   "d": 1040,
   "m": 371
+ },
+ "blog-cmo-agency-inhouse.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-cmo-agency-inhouse.jpg",
+    "avif": "opt/blog-cmo-agency-inhouse-1200.avif",
+    "webp": "opt/blog-cmo-agency-inhouse-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-cmo-agency-inhouse-742.jpg",
+    "avif": "opt/blog-cmo-agency-inhouse-742.avif",
+    "webp": "opt/blog-cmo-agency-inhouse-742.webp"
+   }
+  ],
+  "fallback": "blog-cmo-agency-inhouse.jpg",
+  "d": 1040,
+  "m": 371
  }
 }
