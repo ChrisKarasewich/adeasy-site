@@ -653,5 +653,15 @@
   "ogSource": "blg-22-free-audit-og.jpg",
   "heroImage": "/assets/img/blog-free-audit.jpg",
   "datePublished": "2026-11-23"
+ },
+ "/past-customer-campaigns": {
+  "title": "Three Past-Customer Campaigns to Run First | AdEasy",
+  "description": "Unsold estimates, maintenance reminders and an 18-month win-back: who to send them to, when, and example messages. A free one-page guide for home-service shops.",
+  "crumb": "Past-Customer Campaigns",
+  "h1": "Three Campaigns to Run First.",
+  "og": "/assets/img/og/past-customer-campaigns-og.jpg",
+  "ogAlt": "Three campaigns to run first. A free one-page guide to marketing to past customers, from AdEasy.",
+  "heroImage": "/assets/img/past-customer-campaigns-guide.jpg",
+  "ogSource": "past-customer-campaigns-og.jpg"
  }
 }

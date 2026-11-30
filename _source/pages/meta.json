@@ -601,5 +601,14 @@
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/blog-hvac-google-maps-photo.jpg",
   "h1": "How to Get Your HVAC Company Higher on Google Maps: A Winnipeg Guide"
+ },
+ "past-customer-campaigns": {
+  "url": "/past-customer-campaigns",
+  "title": "Three Past-Customer Campaigns to Run First | AdEasy",
+  "description": "Unsold estimates, maintenance reminders and an 18-month win-back: who to send them to, when, and example messages. A free one-page guide for home-service shops.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/past-customer-campaigns-guide.jpg",
+  "h1": "Three Campaigns to Run First."
  }
 }

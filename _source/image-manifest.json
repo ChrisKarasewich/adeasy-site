@@ -3886,5 +3886,29 @@
   "fallback": "blog-cmo-agency-inhouse.jpg",
   "d": 1040,
   "m": 371
+ },
+ "past-customer-campaigns-guide.jpg": {
+  "w": 920,
+  "h": 1191,
+  "variants": [
+   {
+    "w": 920,
+    "fallback": "past-customer-campaigns-guide.jpg",
+    "avif": "opt/past-customer-campaigns-guide-920.avif",
+    "webp": "opt/past-customer-campaigns-guide-920.webp"
+   }
+  ],
+  "fallback": "past-customer-campaigns-guide.jpg",
+  "d": 460,
+  "m": 371
+ },
+ "icons/pack/adeasy-icon-estimate-orange.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-thermostat-orange.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-service-van-orange.svg": {
+  "svg": true
  }
 }
