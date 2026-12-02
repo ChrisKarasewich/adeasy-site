@@ -503,6 +503,33 @@
   "heroImage": "/assets/img/blog-word-of-mouth-photo.jpg",
   "h1": "We Rely Too Much on Word of Mouth: How Home-Service Companies Get More Consistent Work"
  },
+ "post-marketing-budget-canada": {
+  "url": "/home-service-marketing-budget-canada",
+  "title": "Home-Service Marketing Costs in Canada (2027) | AdEasy",
+  "description": "Typical 2027 marketing budget ranges in CAD for Canadian plumbing, HVAC and electrical companies, by channel, plus how to decide what to spend first.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-marketing-budget-canada.jpg",
+  "h1": "What Does It Cost to Market a Home-Service Business in Canada? 2027 Budget Ranges in CAD"
+ },
+ "post-clean-line-case-study": {
+  "url": "/clean-line-marketing-leadership-case-study",
+  "title": "Clean Line Case Study: 8 Years of Marketing | AdEasy",
+  "description": "How AdEasy went from running Google Ads for Clean Line\u2019s plumbing division in 2018 to leading its marketing: the plan, the numbers and what we\u2019d do again.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-clean-line-case-study.jpg",
+  "h1": "Case Study: 8 Years Leading the Marketing for Clean Line Plumbing, Heating and Electrical"
+ },
+ "post-website-ready-ads": {
+  "url": "/website-ready-for-google-ads",
+  "title": "Is Your Website Ready for Google Ads? 9 Checks | AdEasy",
+  "description": "Nine checks a home-service company should run on its website before spending on Google Ads, from tap-to-call and service pages to call tracking.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-website-ready-ads.jpg",
+  "h1": "Is Your Website Ready for Google Ads? 9 Checks Before You Spend"
+ },
  "post-cmo-agency-inhouse": {
   "url": "/outsourced-cmo-vs-agency-vs-in-house-marketing",
   "title": "Outsourced CMO vs Agency vs In-House Marketing | AdEasy",
@@ -514,12 +541,12 @@
  },
  "post-free-audit": {
   "url": "/what-a-free-marketing-audit-should-cover",
-  "title": "What a Free Marketing Audit Should Cover for Trades | AdEasy",
-  "description": "What a free marketing audit should check for a plumbing, HVAC or electrical company, what you should walk away with, the red flags and what comes after it.",
+  "title": "Free Online Visibility Audit for the Trades | AdEasy",
+  "description": "AdEasy\u2019s free Online Visibility Audit shows where your home-service company ranks on Google, how you compare with competitors and what to fix first.",
   "cta": true,
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/blog-free-audit.jpg",
-  "h1": "What a Free Marketing Audit Should Cover (and What Happens After)"
+  "h1": "Free Online Visibility Audit for Home-Service Companies: What We Check and What You Get"
  },
  "post-marketing-audit": {
   "url": "/how-to-audit-home-service-marketing",

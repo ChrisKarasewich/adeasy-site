@@ -3910,5 +3910,68 @@
  },
  "icons/pack/adeasy-icon-service-van-orange.svg": {
   "svg": true
+ },
+ "blog-clean-line-case-study.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-clean-line-case-study.jpg",
+    "avif": "opt/blog-clean-line-case-study-1200.avif",
+    "webp": "opt/blog-clean-line-case-study-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-clean-line-case-study-742.jpg",
+    "avif": "opt/blog-clean-line-case-study-742.avif",
+    "webp": "opt/blog-clean-line-case-study-742.webp"
+   }
+  ],
+  "fallback": "blog-clean-line-case-study.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-marketing-budget-canada.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-marketing-budget-canada.jpg",
+    "avif": "opt/blog-marketing-budget-canada-1200.avif",
+    "webp": "opt/blog-marketing-budget-canada-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-marketing-budget-canada-742.jpg",
+    "avif": "opt/blog-marketing-budget-canada-742.avif",
+    "webp": "opt/blog-marketing-budget-canada-742.webp"
+   }
+  ],
+  "fallback": "blog-marketing-budget-canada.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-website-ready-ads.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-website-ready-ads.jpg",
+    "avif": "opt/blog-website-ready-ads-1200.avif",
+    "webp": "opt/blog-website-ready-ads-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-website-ready-ads-742.jpg",
+    "avif": "opt/blog-website-ready-ads-742.avif",
+    "webp": "opt/blog-website-ready-ads-742.webp"
+   }
+  ],
+  "fallback": "blog-website-ready-ads.jpg",
+  "d": 1040,
+  "m": 371
  }
 }
