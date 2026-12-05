@@ -3973,5 +3973,26 @@
   "fallback": "blog-website-ready-ads.jpg",
   "d": 1040,
   "m": 371
+ },
+ "chris-karasewich-adeasy-headshot.jpg": {
+  "w": 1000,
+  "h": 1370,
+  "variants": [
+   {
+    "w": 1000,
+    "fallback": "chris-karasewich-adeasy-headshot.jpg",
+    "avif": "opt/chris-karasewich-adeasy-headshot-1000.avif",
+    "webp": "opt/chris-karasewich-adeasy-headshot-1000.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "chris-karasewich-adeasy-headshot-742.jpg",
+    "avif": "opt/chris-karasewich-adeasy-headshot-742.avif",
+    "webp": "opt/chris-karasewich-adeasy-headshot-742.webp"
+   }
+  ],
+  "fallback": "chris-karasewich-adeasy-headshot.jpg",
+  "d": 500,
+  "m": 371
  }
 }
