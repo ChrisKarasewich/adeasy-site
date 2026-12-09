@@ -3994,5 +3994,26 @@
   "fallback": "chris-karasewich-adeasy-headshot.jpg",
   "d": 500,
   "m": 371
+ },
+ "blog-hvac-seasons.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-hvac-seasons.jpg",
+    "avif": "opt/blog-hvac-seasons-1200.avif",
+    "webp": "opt/blog-hvac-seasons-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-hvac-seasons-742.jpg",
+    "avif": "opt/blog-hvac-seasons-742.avif",
+    "webp": "opt/blog-hvac-seasons-742.webp"
+   }
+  ],
+  "fallback": "blog-hvac-seasons.jpg",
+  "d": 1040,
+  "m": 371
  }
 }

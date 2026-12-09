@@ -503,6 +503,15 @@
   "heroImage": "/assets/img/blog-word-of-mouth-photo.jpg",
   "h1": "We Rely Too Much on Word of Mouth: How Home-Service Companies Get More Consistent Work"
  },
+ "post-hvac-seasons": {
+  "url": "/marketing-for-hvac-companies-canada",
+  "title": "HVAC Marketing in Canada: Seasons, Plans and Ads | AdEasy",
+  "description": "How Canadian HVAC companies can plan marketing around the seasons: furnace and AC peaks, maintenance plans, Google vs Meta ads and who owns the plan.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-hvac-seasons.jpg",
+  "h1": "Marketing for HVAC Companies in Canada: Seasonal Demand, Maintenance Plans and Ads"
+ },
  "post-marketing-budget-canada": {
   "url": "/home-service-marketing-budget-canada",
   "title": "Home-Service Marketing Costs in Canada (2027) | AdEasy",
