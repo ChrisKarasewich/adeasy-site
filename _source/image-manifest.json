@@ -4015,5 +4015,47 @@
   "fallback": "blog-hvac-seasons.jpg",
   "d": 1040,
   "m": 371
+ },
+ "blog-crm-follow-up.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-crm-follow-up.jpg",
+    "avif": "opt/blog-crm-follow-up-1200.avif",
+    "webp": "opt/blog-crm-follow-up-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-crm-follow-up-742.jpg",
+    "avif": "opt/blog-crm-follow-up-742.avif",
+    "webp": "opt/blog-crm-follow-up-742.webp"
+   }
+  ],
+  "fallback": "blog-crm-follow-up.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-electrical-contractors.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-electrical-contractors.jpg",
+    "avif": "opt/blog-electrical-contractors-1200.avif",
+    "webp": "opt/blog-electrical-contractors-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-electrical-contractors-742.jpg",
+    "avif": "opt/blog-electrical-contractors-742.avif",
+    "webp": "opt/blog-electrical-contractors-742.webp"
+   }
+  ],
+  "fallback": "blog-electrical-contractors.jpg",
+  "d": 1040,
+  "m": 371
  }
 }

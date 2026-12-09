@@ -45,6 +45,8 @@ PAGES = [
     ("/portfolio/ac-fact-or-fiction-campaign", "post-ac-fact-or-fiction", "results", "post", "/resources"),
     ("/portfolio/window-grants-campaign-earns-140k-lead-generation-campaign", "post-window-grants", "results", "post", "/resources"),
     ("/portfolio/polar-windows-5-signs-facebook-lead-generation-campaign", "post-polar-5-signs", "results", "post", "/resources"),
+    ("/do-home-service-companies-need-a-crm", "post-crm-follow-up", "resources", "post", "/resources"),
+    ("/marketing-for-electrical-contractors", "post-electrical-contractors", "resources", "post", "/resources"),
     ("/marketing-for-hvac-companies-canada", "post-hvac-seasons", "resources", "post", "/resources"),
     ("/home-service-marketing-budget-canada", "post-marketing-budget-canada", "resources", "post", "/resources"),
     ("/clean-line-marketing-leadership-case-study", "post-clean-line-case-study", "resources", "post", "/resources"),

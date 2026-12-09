@@ -503,6 +503,24 @@
   "heroImage": "/assets/img/blog-word-of-mouth-photo.jpg",
   "h1": "We Rely Too Much on Word of Mouth: How Home-Service Companies Get More Consistent Work"
  },
+ "post-crm-follow-up": {
+  "url": "/do-home-service-companies-need-a-crm",
+  "title": "Does Your Home-Service Company Need a CRM? | AdEasy",
+  "description": "What a CRM or field service software does for marketing in a plumbing, HVAC or electrical shop, what it doesn't, and how follow-up turns leads into booked jobs.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-crm-follow-up.jpg",
+  "h1": "Do Home-Service Companies Need a CRM? How Marketing and Follow-Up Work Together"
+ },
+ "post-electrical-contractors": {
+  "url": "/marketing-for-electrical-contractors",
+  "title": "Marketing for Residential Electrical Contractors | AdEasy",
+  "description": "How residential electricians get more qualified calls: service pages, Google Business Profile, reviews, panel and EV charger demand, and who should run it.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-electrical-contractors.jpg",
+  "h1": "Marketing for Electrical Contractors: How Residential Electricians Get More Qualified Calls"
+ },
  "post-hvac-seasons": {
   "url": "/marketing-for-hvac-companies-canada",
   "title": "HVAC Marketing in Canada: Seasons, Plans and Ads | AdEasy",
