@@ -12,7 +12,7 @@
  * What it does:
  *   1. Drops bot submissions (honeypot field "website" filled in).
  *   2. Checks the Turnstile token with Cloudflare before anything else.
- *   3. Contact form: saves a row to the "Leads" tab, emails support@adeasy.com (BCC forms@adeasy.com),
+ *   3. Contact form: saves a row to the "Leads" tab (including the optional marketing opt-in), emails support@adeasy.com (BCC forms@adeasy.com),
  *      reply-to set to the visitor, subject "[ADE] Contact: <name>".
  *   4. Careers form: emails careers@adeasy.com with the resume attached (BCC forms@adeasy.com),
  *      and logs the application (without the file) on the "Applications" tab.
@@ -66,7 +66,18 @@ function verifyTurnstile(token) {
 }
 
 function handleLead(d) {
-  const sheet = tab("Leads", ["Submitted", "Form", "Name", "Company", "Email", "Phone", "Message", "Consent", "Page"]);
+  const sheet = tab("Leads", [
+    "Submitted",
+    "Form",
+    "Name",
+    "Company",
+    "Email",
+    "Phone",
+    "Message",
+    "Consent",
+    "Page",
+    "Marketing opt-in",
+  ]);
   sheet.appendRow([
     new Date(),
     d.form_name,
@@ -77,6 +88,7 @@ function handleLead(d) {
     d.message,
     d.consent ? "Yes" : "No",
     d.page,
+    d.marketing_opt_in ? "Yes" : "No",
   ]);
   const body = [
     `New ${d.form_name} submission from adeasy.com`,
@@ -88,6 +100,7 @@ function handleLead(d) {
     "",
     `Message:\n${d.message || ""}`,
     "",
+    `Marketing opt-in (email and text): ${d.marketing_opt_in ? "Yes" : "No"}`,
     `Page: ${d.page || ""}`,
   ].join("\n");
   MailApp.sendEmail({
@@ -138,6 +151,9 @@ function tab(name, headers) {
   if (!sh) {
     sh = ss.insertSheet(name);
     sh.appendRow(headers);
+  } else if (sh.getLastColumn() < headers.length) {
+    // A column was added to this form since the tab was created: write the new header names.
+    sh.getRange(1, 1, 1, headers.length).setValues([headers]);
   }
   return sh;
 }

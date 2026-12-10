@@ -256,17 +256,43 @@ def head(p, schema, demo, hero):
 
 GTM_SNIPPET = """<script>
 /* GTM loads on the visitor's first interaction, or GTM_DELAY ms after the page finishes loading.
-   Tradeoff: a visitor who leaves before either happens is not counted. */
+   Tradeoff: a visitor who leaves before either happens is not counted.
+   Consent: visitors in Quebec (Law 25) get nothing until they press Accept on the privacy banner
+   (site.js draws it). Anyone who picks Decline under "Privacy Choices" in the footer is never
+   tracked. Everyone else is tracked as before. /api/geo (worker/index.js) supplies the region;
+   if it can't be reached, the visitor is treated as outside Quebec. */
 window.dataLayer = window.dataLayer || [];
 (function () {
-  var done = false;
-  function load() {
-    if (done) return; done = true;
+  var KEY = 'ae_consent', done = false, wanted = false, allowed = false;
+  function get(store, k) { try { return window[store].getItem(k); } catch (e) { return null; } }
+  function put(store, k, v) { try { window[store].setItem(k, v); } catch (e) {} }
+  function inject() {
+    if (done || !allowed || !wanted) return; done = true;
     window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     var s = document.createElement('script'); s.async = true;
     s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM_ID';
     document.head.appendChild(s);
   }
+  var choice = get('localStorage', KEY);
+  var c = window.aeConsent = {
+    state: choice || 'checking',
+    loaded: function () { return done; },
+    grant: function () { put('localStorage', KEY, 'granted'); c.state = 'granted'; allowed = wanted = true; inject(); },
+    deny: function () { put('localStorage', KEY, 'denied'); c.state = 'denied'; allowed = false; }
+  };
+  function region(r) {
+    if (r === 'CA-QC') { c.state = 'needed'; document.dispatchEvent(new Event('ae:consent-needed')); }
+    else { c.state = 'not-required'; allowed = true; inject(); }
+  }
+  if (choice === 'granted') allowed = true;
+  else if (!choice) {
+    var r = get('sessionStorage', 'ae_region');
+    if (r !== null) region(r);
+    else fetch('/api/geo').then(function (x) { return x.json(); }).then(function (g) {
+      r = (g.country || '') + '-' + (g.region || ''); put('sessionStorage', 'ae_region', r); region(r);
+    }).catch(function () { region(''); });
+  }
+  function load() { wanted = true; inject(); }
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { window.addEventListener(e, load, { once: true, passive: true }); });
   window.addEventListener('load', function () { setTimeout(load, GTM_DELAY); });
 })();

@@ -39,6 +39,7 @@ PAGES = [
     ("/marketing-systems-assessment/booked", "assessment-booked", "", "utility", "/marketing-systems-assessment"),
     ("/privacy-policy", "privacy-policy", "", "legal", "/"),
     ("/terms-of-use", "terms-of-use", "", "legal", "/"),
+    ("/accessibility", "accessibility", "", "legal", "/"),
     ("/404", "404", "", "utility", "/"),  # served for any unknown URL (wrangler.jsonc: not_found_handling)
     # Blog and older case-study posts keep their old WordPress slugs so no redirect is needed.
     ("/portfolio/spring-checkup-ad-campaign", "post-spring-checkup", "results", "post", "/resources"),
