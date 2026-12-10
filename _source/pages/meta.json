@@ -278,6 +278,15 @@
   "heroImage": "",
   "h1": "The Fine Print, in Plain Language."
  },
+ "accessibility": {
+  "url": "/accessibility",
+  "title": "Accessibility Statement | AdEasy",
+  "description": "How AdEasy makes adeasy.com and its services accessible, and how to ask for another format.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "",
+  "h1": "Easy to Use. For Everyone."
+ },
  "post-spring-checkup": {
   "url": "/portfolio/spring-checkup-ad-campaign",
   "title": "Spring Checkup Campaign Lifts Revenue per Visit 125% | AdEasy",
