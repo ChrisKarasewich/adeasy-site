@@ -4037,6 +4037,27 @@
   "d": 1040,
   "m": 371
  },
+ "blog-trades-winnipeg.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-trades-winnipeg.jpg",
+    "avif": "opt/blog-trades-winnipeg-1200.avif",
+    "webp": "opt/blog-trades-winnipeg-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-trades-winnipeg-742.jpg",
+    "avif": "opt/blog-trades-winnipeg-742.avif",
+    "webp": "opt/blog-trades-winnipeg-742.webp"
+   }
+  ],
+  "fallback": "blog-trades-winnipeg.jpg",
+  "d": 1040,
+  "m": 371
+ },
  "blog-electrical-contractors.jpg": {
   "w": 1200,
   "h": 630,

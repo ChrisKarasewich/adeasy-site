@@ -503,6 +503,15 @@
   "heroImage": "/assets/img/blog-word-of-mouth-photo.jpg",
   "h1": "We Rely Too Much on Word of Mouth: How Home-Service Companies Get More Consistent Work"
  },
+ "post-trades-winnipeg": {
+  "url": "/marketing-for-trades-winnipeg",
+  "title": "Winnipeg Trades Marketing: Leadership, Not Vendors | AdEasy",
+  "description": "What marketing leadership looks like for a Winnipeg plumbing, HVAC or electrical company: one lead, one plan, one budget and a monthly report on booked jobs.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-trades-winnipeg.jpg",
+  "h1": "Marketing for Trades in Winnipeg: What Marketing Leadership Looks Like for a Trades Business"
+ },
  "post-crm-follow-up": {
   "url": "/do-home-service-companies-need-a-crm",
   "title": "Does Your Home-Service Company Need a CRM? | AdEasy",
