@@ -319,6 +319,15 @@
   "ogAlt": "AdEasy logo on a navy background",
   "heroImage": ""
  },
+ "/accessibility": {
+  "title": "Accessibility Statement | AdEasy",
+  "description": "How AdEasy makes adeasy.com and its services accessible, where we fall short, and how to ask for another format or report a problem.",
+  "crumb": "Accessibility",
+  "h1": "Easy to Use. For Everyone.",
+  "og": "/assets/img/og/adeasy-default-og.jpg",
+  "ogAlt": "AdEasy logo on a navy background",
+  "heroImage": ""
+ },
  "/portfolio/spring-checkup-ad-campaign": {
   "title": "Spring Checkup Campaign Lifts Revenue 125% | AdEasy",
   "description": "A bundled Spring Checkup offer helped Winnipeg homeowners prevent basement flooding and raised Clean Line’s average revenue per visit by 125%.",

@@ -33,7 +33,7 @@ RETIRED_IMAGES = {
     "assets/img/opt/home-service-owner-with-technician-858.avif", "assets/img/opt/home-service-owner-with-technician-858.webp",
     "assets/img/opt/home-service-owner-with-technician-wide-658.avif", "assets/img/opt/home-service-owner-with-technician-wide-658.webp",
 }
-SKIP_DIRS = {"tools", "_source", ".git"}
+SKIP_DIRS = {"tools", "_source", ".git", "worker"}
 PLACEHOLDERS = re.compile(r"GTM-X{4,}|555-|example\.com|lorem|TODO|XXXX|Placeholder ·", re.I)
 GOOD_TEL = {"tel:+12048094978"}
 GOOD_MAIL = {"mailto:support@adeasy.com", "mailto:careers@adeasy.com", "mailto:chris@adeasy.com"}

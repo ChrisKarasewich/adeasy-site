@@ -1,9 +1,68 @@
-/* site.js: behaviour shared by every page: phone menu, phone/email click events,
+/* site.js: behaviour shared by every page: privacy banner, phone menu, phone/email click events,
    and the few page features that need JavaScript (Home bar chart, Resources filter,
    Client Photo Gallery filter and lightbox, Calendly embed on the assessment page). */
 (function () {
   "use strict";
   var dl = (window.dataLayer = window.dataLayer || []);
+
+  /* ---- Privacy banner ----
+     Shown automatically only to visitors in Quebec (the head loader decides and fires
+     "ae:consent-needed"). Anyone can reopen it with the "Privacy Choices" link in the footer.
+     Accept loads Google Analytics and Apollo right away; Decline keeps them off on every page. */
+  function consentBanner(fromFooter) {
+    var c = window.aeConsent;
+    if (!c || document.querySelector(".consent-bar")) return;
+    var quebec = c.state === "needed";
+    var bar = document.createElement("div");
+    bar.className = "consent-bar";
+    bar.setAttribute("role", "region");
+    bar.setAttribute("aria-label", "Privacy choices");
+    var status = "";
+    if (fromFooter) status = c.state === "denied" ? " They are off right now." : " They are on right now.";
+    bar.innerHTML =
+      '<div class="consent-bar__inner">' +
+      '<p class="consent-bar__text">We use Google Analytics and Apollo to see how people use this site and which businesses visit it. May we turn them on?' +
+      status +
+      ' <a href="/privacy-policy#cookies">Privacy Policy</a></p>' +
+      (quebec
+        ? '<p class="consent-bar__text consent-bar__text--fr" lang="fr">Nous utilisons Google Analytics et Apollo pour comprendre l’utilisation de ce site et savoir quelles entreprises le visitent. Pouvons-nous les activer?</p>'
+        : "") +
+      '<div class="consent-bar__actions">' +
+      '<button type="button" class="consent-bar__btn" data-choice="deny">' +
+      (quebec ? "Decline / Refuser" : "Decline") +
+      "</button>" +
+      '<button type="button" class="consent-bar__btn consent-bar__btn--primary" data-choice="grant">' +
+      (quebec ? "Accept / Accepter" : "Accept") +
+      "</button>" +
+      "</div></div>";
+    bar.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-choice]");
+      if (!btn) return;
+      var wasLoaded = c.loaded();
+      c[btn.getAttribute("data-choice")]();
+      if (btn.getAttribute("data-choice") === "deny" && wasLoaded) {
+        // Already running on this page: the choice takes effect from the next page.
+        bar.querySelector(".consent-bar__inner").innerHTML =
+          '<p class="consent-bar__text">Saved. Tracking stays off from your next page on.</p>';
+        setTimeout(function () {
+          bar.remove();
+        }, 4000);
+      } else {
+        bar.remove();
+      }
+    });
+    document.body.appendChild(bar);
+    if (fromFooter) bar.querySelector("[data-choice]").focus();
+  }
+  if (window.aeConsent && window.aeConsent.state === "needed") consentBanner(false);
+  document.addEventListener("ae:consent-needed", function () {
+    consentBanner(false);
+  });
+  document.querySelectorAll("[data-consent-open]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      consentBanner(true);
+    });
+  });
 
   /* ---- Phone menu ---- */
   var toggle = document.querySelector(".nav-toggle");

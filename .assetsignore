@@ -12,3 +12,5 @@ _source/
 .DS_Store
 **/.DS_Store
 .gitattributes
+worker/
+.wrangler/

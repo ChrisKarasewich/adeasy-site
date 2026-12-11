@@ -35,23 +35,49 @@
 <!-- Stylesheets -->
 <link href="/assets/css/base.css?v=d71e4181" media="print" onload="this.media='all'" rel="stylesheet"/>
 <link href="/assets/css/layout.css?v=b91c51c2" media="print" onload="this.media='all'" rel="stylesheet"/>
-<link href="/assets/css/components.css?v=3d0186cf" media="print" onload="this.media='all'" rel="stylesheet"/>
+<link href="/assets/css/components.css?v=4e265f7a" media="print" onload="this.media='all'" rel="stylesheet"/>
 <link href="/assets/css/pages.css?v=02725751" media="print" onload="this.media='all'" rel="stylesheet"/>
-<noscript><link href="/assets/css/base.css?v=d71e4181" rel="stylesheet"/><link href="/assets/css/layout.css?v=b91c51c2" rel="stylesheet"/><link href="/assets/css/components.css?v=3d0186cf" rel="stylesheet"/><link href="/assets/css/pages.css?v=02725751" rel="stylesheet"/></noscript>
+<noscript><link href="/assets/css/base.css?v=d71e4181" rel="stylesheet"/><link href="/assets/css/layout.css?v=b91c51c2" rel="stylesheet"/><link href="/assets/css/components.css?v=4e265f7a" rel="stylesheet"/><link href="/assets/css/pages.css?v=02725751" rel="stylesheet"/></noscript>
 <!-- Tracking -->
 <script>
 /* GTM loads on the visitor's first interaction, or 2000 ms after the page finishes loading.
-   Tradeoff: a visitor who leaves before either happens is not counted. */
+   Tradeoff: a visitor who leaves before either happens is not counted.
+   Consent: visitors in Quebec (Law 25) get nothing until they press Accept on the privacy banner
+   (site.js draws it). Anyone who picks Decline under "Privacy Choices" in the footer is never
+   tracked. Everyone else is tracked as before. /api/geo (worker/index.js) supplies the region;
+   if it can't be reached, the visitor is treated as outside Quebec. */
 window.dataLayer = window.dataLayer || [];
 (function () {
-  var done = false;
-  function load() {
-    if (done) return; done = true;
+  var KEY = 'ae_consent', done = false, wanted = false, allowed = false;
+  function get(store, k) { try { return window[store].getItem(k); } catch (e) { return null; } }
+  function put(store, k, v) { try { window[store].setItem(k, v); } catch (e) {} }
+  function inject() {
+    if (done || !allowed || !wanted) return; done = true;
     window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     var s = document.createElement('script'); s.async = true;
     s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-TZXK3K4';
     document.head.appendChild(s);
   }
+  var choice = get('localStorage', KEY);
+  var c = window.aeConsent = {
+    state: choice || 'checking',
+    loaded: function () { return done; },
+    grant: function () { put('localStorage', KEY, 'granted'); c.state = 'granted'; allowed = wanted = true; inject(); },
+    deny: function () { put('localStorage', KEY, 'denied'); c.state = 'denied'; allowed = false; }
+  };
+  function region(r) {
+    if (r === 'CA-QC') { c.state = 'needed'; document.dispatchEvent(new Event('ae:consent-needed')); }
+    else { c.state = 'not-required'; allowed = true; inject(); }
+  }
+  if (choice === 'granted') allowed = true;
+  else if (!choice) {
+    var r = get('sessionStorage', 'ae_region');
+    if (r !== null) region(r);
+    else fetch('/api/geo').then(function (x) { return x.json(); }).then(function (g) {
+      r = (g.country || '') + '-' + (g.region || ''); put('sessionStorage', 'ae_region', r); region(r);
+    }).catch(function () { region(''); });
+  }
+  function load() { wanted = true; inject(); }
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (e) { window.addEventListener(e, load, { once: true, passive: true }); });
   window.addEventListener('load', function () { setTimeout(load, 2000); });
 })();
@@ -1033,8 +1059,8 @@ window.dataLayer = window.dataLayer || [];
             margin: 0;
             max-width: 340px;
           ">
-          AdEasy is marketing leadership for growing home-service brands: your outsourced CMO, with a team of builders behind you.
-          More qualified customers, less marketing to manage.
+          AdEasy is marketing leadership for growing home-service brands: your outsourced CMO, with a team of builders
+          behind you. More qualified customers, less marketing to manage.
         </p>
 <a class="ft-hv-3" href="https://calendly.com/chris_karasewich/discovery-call" rel="noopener" style="
             display: inline-block;
@@ -1205,6 +1231,17 @@ window.dataLayer = window.dataLayer || [];
           ">
           Terms of Use
         </a>
+<a class="ft-hv-2" href="/accessibility" style="
+            font-family: var(--font-mono);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(252, 242, 230, 0.55);
+          ">
+          Accessibility
+        </a>
+<button class="ft-consent" data-consent-open="" type="button">Privacy Choices</button>
 <span style="
             font-family: var(--font-mono);
             font-size: 10px;
@@ -1219,4 +1256,4 @@ window.dataLayer = window.dataLayer || [];
 </div>
 </div>
 </footer>
-<script defer="" src="/assets/js/site.js?v=b740e6e1"></script></body></html>
+<script defer="" src="/assets/js/site.js?v=f29cb4b0"></script></body></html>

@@ -69,7 +69,7 @@ All in `tools/site_config.py`:
 
 ## Tracking
 
-GTM loads on the visitor's first interaction, or 2 seconds after the page loads. Events pushed by
+GTM loads on the visitor's first interaction, or 2 seconds after the page loads. Visitors in Quebec (Law 25) see a privacy banner and nothing loads until they press Accept; anyone can turn tracking off with "Privacy Choices" in the footer. The region comes from `/api/geo`, the only route that runs Worker code (`worker/index.js`, `run_worker_first` in `wrangler.jsonc`). Events pushed by
 the site: `generate_lead` (form_name), `phone_click` and `email_click` (link_location),
 `booking_complete` (Calendly booking on the assessment page). No names, emails or phone numbers
 are ever sent to GA4.
