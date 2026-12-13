@@ -37,6 +37,20 @@ ORG = {
         "https://maps.google.com/maps?cid=17454972190687433679",  # Google Business Profile
     ],
     "founder_linkedin": "https://www.linkedin.com/in/karasewich",
+    "gbp": "https://maps.google.com/maps?cid=17454972190687433679",  # Google Business Profile (schema hasMap)
+    # What AdEasy does, in plain terms, for schema knowsAbout (read by search engines and AI assistants)
+    "knowsAbout": [
+        "Marketing for home-service businesses",
+        "Plumbing company marketing",
+        "HVAC company marketing",
+        "Electrical contractor marketing",
+        "Window and door company marketing",
+        "Google Ads for contractors",
+        "Meta Ads for contractors",
+        "Local SEO and Google Business Profile",
+        "Call tracking and lead-to-job tracking",
+        "Outsourced CMO",
+    ],
 }
 
 BOOKING_URL = "https://calendly.com/chris_karasewich/discovery-call"

@@ -143,13 +143,20 @@ def schema_for(p, page_soup):
         "foundingDate": C.ORG["foundingDate"],
         "founder": {"@type": "Person", "@id": C.SITE + "/about#chris-karasewich", "name": C.ORG["founder"],
                     "jobTitle": "Founder and President", "sameAs": [C.ORG["founder_linkedin"]]},
-        "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
+        # the office city and province first, so local search and AI answers tie AdEasy to Winnipeg
+        "areaServed": [{"@type": "City", "name": "Winnipeg"}, {"@type": "State", "name": "Manitoba"},
+                       {"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
+        "hasMap": C.ORG["gbp"],
+        "knowsAbout": C.ORG["knowsAbout"],
         # the company sentence; the homepage meta description now leads with the Online Visibility Audit
         "description": SEO["/"].get("orgDescription", SEO["/"]["description"]),
         "sameAs": C.ORG["sameAs"],
     }
+    # The full business node (name, address, phone) goes on every page, not just the homepage, so
+    # every page carries machine-readable NAP that matches the Google Business Profile. Same @id
+    # everywhere, so search engines read it as one business.
+    out.append(org)
     if p["url"] == "/":
-        out.append(org)
         out.append({"@type": "WebSite", "@id": C.SITE + "/#website", "name": "AdEasy", "url": C.SITE + "/",
                     "publisher": {"@id": C.SITE + "/#organization"}})
     else:
@@ -173,6 +180,9 @@ def schema_for(p, page_soup):
                     "publisher": {"@id": C.SITE + "/#organization"}, "mainEntityOfPage": abs_url(p["url"])})
     if p["type"] == "about":
         out.append({"@type": "AboutPage", "url": abs_url(p["url"]), "about": {"@id": C.SITE + "/#organization"}})
+    if p["type"] == "contact":
+        out.append({"@type": "ContactPage", "url": abs_url(p["url"]), "name": SEO[p["url"]]["title"],
+                    "mainEntity": {"@id": C.SITE + "/#organization"}})
     # FAQPage from <details><summary> blocks on the page
     faqs = []
     for d in page_soup.find_all("details"):
