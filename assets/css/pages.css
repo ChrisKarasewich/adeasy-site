@@ -331,6 +331,109 @@
   }
 }
 
+/* How We Compare: one row per option, AdEasy highlighted in navy; stacks into cards on phones */
+.svc-compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--navy-700);
+}
+.svc-compare thead th {
+  text-align: left;
+  vertical-align: bottom;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  color: #6e604a;
+  padding: 0 18px 14px;
+  border-bottom: 2px solid var(--orange-800);
+}
+.svc-compare tbody th,
+.svc-compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: 20px 18px;
+  border-bottom: 1px solid rgba(30, 40, 89, 0.18);
+}
+.svc-compare tbody th {
+  width: 19%;
+  font-size: 17px;
+  font-weight: 700;
+}
+.svc-compare tr.svc-compare__us th,
+.svc-compare tr.svc-compare__us td {
+  background: var(--navy-700);
+  color: #fcf2e6;
+  font-weight: 700;
+  border-bottom-color: var(--navy-700);
+}
+.svc-compare tr.svc-compare__us th {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 22px;
+  color: #78bec4;
+}
+@media (max-width: 820px) {
+  .svc-compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .svc-compare,
+  .svc-compare tbody,
+  .svc-compare tr,
+  .svc-compare tbody th,
+  .svc-compare td {
+    display: block;
+    width: auto;
+  }
+  .svc-compare tr {
+    background: #fffcf5;
+    border: 1px solid rgba(30, 40, 89, 0.2);
+    padding: 4px 20px 8px;
+    margin: 0 0 16px;
+  }
+  .svc-compare tr.svc-compare__us {
+    background: var(--navy-700);
+    border-color: var(--navy-700);
+  }
+  .svc-compare tbody th,
+  .svc-compare tr.svc-compare__us th {
+    width: auto;
+    padding: 16px 0 8px;
+    border-bottom: 0;
+    background: transparent;
+  }
+  .svc-compare td,
+  .svc-compare tr.svc-compare__us td {
+    background: transparent;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(30, 40, 89, 0.12);
+  }
+  .svc-compare tr.svc-compare__us td {
+    border-bottom-color: rgba(252, 242, 230, 0.2);
+  }
+  .svc-compare td:last-child,
+  .svc-compare tr.svc-compare__us td:last-child {
+    border-bottom: 0;
+  }
+  .svc-compare td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #6e604a;
+    margin-bottom: 2px;
+  }
+  .svc-compare tr.svc-compare__us td::before {
+    color: #78bec4;
+  }
+}
+
 /* ==== Page: /who-we-help ==== */
 .ind-hv-1:hover {
   background: #fcf2e6 !important;
