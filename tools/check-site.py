@@ -148,7 +148,8 @@ def main():
                 else:
                     bad(f, f"broken url({r})")
     # manifest icons, og images and pages count as referenced
-    referenced |= {"icon-192.png", "icon-512.png"} | set(html_files)
+    # manifest icons and the schema wordmark (tools/build-html.py) count as referenced
+    referenced |= {"icon-192.png", "icon-512.png", "assets/img/adeasy-logo.svg"} | set(html_files)
     for f in html_files:
         for m in re.findall(r'content="https://adeasy\.com(/assets/[^"]+)"', open(os.path.join(ROOT, f)).read()):
             if resolve(m):

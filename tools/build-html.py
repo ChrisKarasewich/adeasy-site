@@ -133,7 +133,8 @@ def schema_for(p, page_soup):
         "name": C.ORG["name"],
         "legalName": C.ORG["legalName"],
         "url": C.SITE + "/",
-        "logo": C.SITE + "/icon-512.png",
+        # the AD mark, then the full wordmark so image lookups match the AdEasy name
+        "logo": [C.SITE + "/icon-512.png", C.SITE + "/assets/img/adeasy-logo.svg"],
         "image": C.SITE + SEO["/"]["og"],
         "telephone": C.ORG["phone"],
         "email": C.ORG["email"],
