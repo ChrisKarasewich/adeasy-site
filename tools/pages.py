@@ -46,6 +46,7 @@ PAGES = [
     ("/portfolio/ac-fact-or-fiction-campaign", "post-ac-fact-or-fiction", "results", "post", "/resources"),
     ("/portfolio/window-grants-campaign-earns-140k-lead-generation-campaign", "post-window-grants", "results", "post", "/resources"),
     ("/portfolio/polar-windows-5-signs-facebook-lead-generation-campaign", "post-polar-5-signs", "results", "post", "/resources"),
+    ("/year-end-marketing-checklist", "post-year-end-checklist", "resources", "post", "/resources"),
     ("/marketing-for-trades-winnipeg", "post-trades-winnipeg", "resources", "post", "/resources"),
     ("/do-home-service-companies-need-a-crm", "post-crm-follow-up", "resources", "post", "/resources"),
     ("/marketing-for-electrical-contractors", "post-electrical-contractors", "resources", "post", "/resources"),

@@ -682,5 +682,14 @@
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/past-customer-campaigns-guide.jpg",
   "h1": "Three Campaigns to Run First."
+ },
+ "post-year-end-checklist": {
+  "url": "/year-end-marketing-checklist",
+  "title": "Year-End Marketing Checklist for Home-Service Owners | AdEasy",
+  "description": "Twelve marketing checks for plumbing, HVAC and electrical owners before the year closes: leads by source, forms, tracking, Google, reviews and the 2027 budget.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-year-end-checklist.jpg",
+  "h1": "The Year-End Marketing Checklist for Home-Service Owners: 12 Checks Before January"
  }
 }

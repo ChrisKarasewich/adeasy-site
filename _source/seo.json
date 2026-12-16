@@ -749,5 +749,16 @@
   "ogAlt": "Three campaigns to run first. A free one-page guide to marketing to past customers, from AdEasy.",
   "heroImage": "/assets/img/past-customer-campaigns-guide.jpg",
   "ogSource": "past-customer-campaigns-og.jpg"
+ },
+ "/year-end-marketing-checklist": {
+  "title": "Year-End Marketing Checklist for Home-Service Owners | AdEasy",
+  "description": "Twelve marketing checks for plumbing, HVAC and electrical owners before the year closes: leads by source, forms, tracking, Google, reviews and the 2027 budget.",
+  "crumb": "Year-End Marketing Checklist",
+  "h1": "The Year-End Marketing Checklist for Home-Service Owners: 12 Checks Before January",
+  "og": "/assets/img/og/post-year-end-checklist-og.jpg",
+  "ogAlt": "A checklist in a box: leads by source, cost per booked job, test your own form, holiday hours on Google, 2027 budget from booked jobs, with 7 more checks. Headline: 12 checks before January.",
+  "ogSource": "blg-06-year-end-checklist-og.jpg",
+  "heroImage": "/assets/img/blog-year-end-checklist.jpg",
+  "datePublished": "2026-12-16"
  }
 }

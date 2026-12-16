@@ -4078,5 +4078,26 @@
   "fallback": "blog-electrical-contractors.jpg",
   "d": 1040,
   "m": 371
+ },
+ "blog-year-end-checklist.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-year-end-checklist.jpg",
+    "avif": "opt/blog-year-end-checklist-1200.avif",
+    "webp": "opt/blog-year-end-checklist-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-year-end-checklist-742.jpg",
+    "avif": "opt/blog-year-end-checklist-742.avif",
+    "webp": "opt/blog-year-end-checklist-742.webp"
+   }
+  ],
+  "fallback": "blog-year-end-checklist.jpg",
+  "d": 1040,
+  "m": 371
  }
 }
