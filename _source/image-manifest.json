@@ -4099,5 +4099,47 @@
   "fallback": "blog-year-end-checklist.jpg",
   "d": 1040,
   "m": 371
+ },
+ "blog-cost-per-lead.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-cost-per-lead.jpg",
+    "avif": "opt/blog-cost-per-lead-1200.avif",
+    "webp": "opt/blog-cost-per-lead-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-cost-per-lead-742.jpg",
+    "avif": "opt/blog-cost-per-lead-742.avif",
+    "webp": "opt/blog-cost-per-lead-742.webp"
+   }
+  ],
+  "fallback": "blog-cost-per-lead.jpg",
+  "d": 1040,
+  "m": 371
+ },
+ "blog-marketing-channels.jpg": {
+  "w": 1200,
+  "h": 630,
+  "variants": [
+   {
+    "w": 1200,
+    "fallback": "blog-marketing-channels.jpg",
+    "avif": "opt/blog-marketing-channels-1200.avif",
+    "webp": "opt/blog-marketing-channels-1200.webp"
+   },
+   {
+    "w": 742,
+    "fallback": "blog-marketing-channels-742.jpg",
+    "avif": "opt/blog-marketing-channels-742.avif",
+    "webp": "opt/blog-marketing-channels-742.webp"
+   }
+  ],
+  "fallback": "blog-marketing-channels.jpg",
+  "d": 1040,
+  "m": 371
  }
 }

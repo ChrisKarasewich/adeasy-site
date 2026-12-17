@@ -691,5 +691,23 @@
   "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
   "heroImage": "/assets/img/blog-year-end-checklist.jpg",
   "h1": "The Year-End Marketing Checklist for Home-Service Owners: 12 Checks Before January"
+ },
+ "post-cost-per-lead": {
+  "url": "/cost-per-lead-home-service",
+  "title": "How to Read a Cost per Lead for Home Services | AdEasy",
+  "description": "Two vendors quote you a cost per lead and neither number means what you think. How home-service owners read media-only, all-in, qualified and booked costs.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-cost-per-lead.jpg",
+  "h1": "How to Read a Cost per Lead: Media-Only vs All-In, Leads vs Qualified Leads"
+ },
+ "post-marketing-channels": {
+  "url": "/home-service-marketing-channels",
+  "title": "Home-Service Marketing Channels: Jobs and Costs | AdEasy",
+  "description": "Not every marketing channel is supposed to make the phone ring. What each channel does for a home-service business, what it typically costs, and how to pick a mix.",
+  "cta": true,
+  "wrapperStyle": "background: #FCF2E6; min-height: 100vh;",
+  "heroImage": "/assets/img/blog-marketing-channels.jpg",
+  "h1": "What Every Marketing Channel Is Good For (and What It Costs) for Home-Service Businesses"
  }
 }

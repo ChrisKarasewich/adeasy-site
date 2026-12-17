@@ -760,5 +760,27 @@
   "ogSource": "blg-06-year-end-checklist-og.jpg",
   "heroImage": "/assets/img/blog-year-end-checklist.jpg",
   "datePublished": "2026-12-16"
+ },
+ "/cost-per-lead-home-service": {
+  "title": "How to Read a Cost per Lead for Home Services | AdEasy",
+  "description": "Two vendors quote you a cost per lead and neither number means what you think. How home-service owners read media-only, all-in, qualified and booked costs.",
+  "crumb": "How to Read a Cost per Lead",
+  "h1": "How to Read a Cost per Lead: Media-Only vs All-In, Leads vs Qualified Leads",
+  "og": "/assets/img/og/post-cost-per-lead-og.jpg",
+  "ogAlt": "A bar chart in a box comparing four numbers from one sample campaign: cost per lead media only $40, all-in $65, cost per qualified lead $108, cost per booked job $181. Headline: Which cost per lead are you looking at?",
+  "ogSource": "blg-05-cost-per-lead-og.jpg",
+  "heroImage": "/assets/img/blog-cost-per-lead.jpg",
+  "datePublished": "2026-12-29"
+ },
+ "/home-service-marketing-channels": {
+  "title": "Home-Service Marketing Channels: Jobs and Costs | AdEasy",
+  "description": "Not every marketing channel is supposed to make the phone ring. What each channel does for a home-service business, what it typically costs, and how to pick a mix.",
+  "crumb": "Home-Service Marketing Channels",
+  "h1": "What Every Marketing Channel Is Good For (and What It Costs) for Home-Service Businesses",
+  "og": "/assets/img/og/post-marketing-channels-og.jpg",
+  "ogAlt": "A box with two columns of marketing channels. Catch demand: Google Search ads, Local Services Ads, SEO and Google profile, AI search. Build familiarity: Meta and YouTube, billboards, truck wraps, direct mail. Headline: Not every channel rings the phone.",
+  "ogSource": "blg-04-marketing-channels-og.jpg",
+  "heroImage": "/assets/img/blog-marketing-channels.jpg",
+  "datePublished": "2026-12-30"
  }
 }
