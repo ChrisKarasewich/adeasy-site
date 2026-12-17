@@ -98,6 +98,10 @@
     object-fit: cover !important;
     object-position: center 25% !important;
   }
+  /* Founder headshot (Home, About): a tall portrait, so a square crop keeps head and shoulders in frame on phones */
+  img.img-crop-portrait.img-headshot {
+    aspect-ratio: 1 / 1 !important;
+  }
   img.img-hero-owner {
     border-radius: 22px !important;
   }
