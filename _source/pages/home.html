@@ -1,7 +1,7 @@
 <!-- SECTION: Hero -->
 <div class="hero" id="hero">
   <div class="hero__inner">
-    <div class="split__main">
+    <div class="split__main" style="container-type: inline-size">
       <div
         style="
           font-family: var(--font-mono);
@@ -16,21 +16,8 @@
       >
         Marketing Leadership for Home-Service Brands
       </div>
-      <h1
-        style="
-          --m-em: 15.34;
-          --m-off: 40px;
-          --m-max: 32px;
-          font-family: var(--font-display);
-          font-weight: 400;
-          font-size: clamp(32px, 3.4vw, 50px);
-          line-height: 1.08;
-          letter-spacing: 0.005em;
-          color: #fcf2e6;
-          margin: 0 0 26px;
-        "
-      >
-        More Qualified Customers.<br /><em style="font-style: normal; color: #f1600d">Less Marketing to Manage.</em>
+      <h1 class="home-hero-h1">
+        <span>You Know What Marketing Costs.</span><span style="color: #f1600d">Do You Know What It Books?</span>
       </h1>
       <p
         style="
@@ -55,11 +42,10 @@
           max-width: 700px;
         "
       >
-        You’ve got a website, some ads and a few vendors. What you don’t have is a straight answer on which of it brings
-        in work. We lead your marketing, count every call and form, and sit down with you each month to show you what
-        the money did.
+        You’re paying for a website, ads and a few vendors. We lead all of it for you: we build the plan, count every call
+        and form, and sit down with you each month to show you what the money did.
       </p>
-      <div style="display: flex; gap: 16px; flex-wrap: wrap; align-items: center">
+      <div style="display: flex; gap: 16px 28px; flex-wrap: wrap; align-items: center">
         <a
           class="home-hv-1"
           href="https://calendly.com/chris_karasewich/discovery-call"
@@ -79,8 +65,6 @@
           "
           >Let’s Talk Shop</a
         >
-      </div>
-      <div style="margin-top: 22px">
         <a
           class="home-hv-4"
           href="/online-visibility-audit"
@@ -259,16 +243,16 @@
   </div>
 </div>
 <!-- /SECTION: Client partners -->
-<!-- SECTION: Why owners hire us -->
-<section class="section--cream" id="why-owners-hire-us">
+<!-- SECTION: Sound familiar -->
+<section class="section--cream home-pf" id="sound-familiar">
   <div class="container">
     <div class="section-label">
-      <span class="section-label__text">01 · Why Owners Hire Us</span>
+      <span class="section-label__text">01 · Sound Familiar?</span>
       <span class="section-label__rule"></span>
     </div>
     <h2
       style="
-        --m-em: 16.2;
+        --m-em: 16.63;
         --m-off: 40px;
         --m-max: 32px;
         font-family: var(--font-display);
@@ -280,79 +264,86 @@
         margin: 0 0 24px;
       "
     >
-      Know Where Your Next Month<br /><span style="color: #c44908">of Work Is Coming From.</span>
+      Your Marketing Has Vendors.<br /><span style="color: #c44908">It Doesn’t Have a Leader.</span>
     </h2>
-    <p class="section-intro">
-      Most owners we meet already have marketing. What they don’t have is a straight answer to the questions that
-      matter: which calls came from where, what the money did and what to spend on next. That’s the job we take on.
-    </p>
-    <div
-      style="
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-        gap: clamp(32px, 4vw, 56px);
-      "
-    >
-      <div class="list-row">
-        <h3 class="card__title">Know What’s Working</h3>
-        <p class="text-body">
-          We track every call and form and count the real customers, not spam or duplicates. You see which channels
-          bring in the work you want.
-        </p>
+    <div class="home-pf__head">
+      <p class="section-intro" style="margin: 0">
+        Most owners we meet aren’t short on marketing. They’re short on someone who owns it. If a few of these sound
+        like your shop, we should talk.
+      </p>
+      <div class="home-pf__arrows">
+        <button class="home-pf__arrow" type="button" data-pf="-1" aria-label="Previous card" disabled>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+        </button>
+        <button class="home-pf__arrow" type="button" data-pf="1" aria-label="Next card">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+        </button>
       </div>
-      <div class="list-row">
-        <h3 class="card__title">Know Where the Money Went</h3>
-        <p class="text-body">
-          Once a month we sit down with you in person and go through the numbers: cost per qualified lead, what each
-          vendor delivered and what changed.
-        </p>
-      </div>
-      <div class="list-row">
-        <h3 class="card__title">Know What’s Next</h3>
-        <p class="text-body">
-          Your 12-Month Marketing Plan says what gets built, who owns it and what it costs. We review it every month and
-          update it as results come in.
-        </p>
-      </div>
-      <div class="list-row">
-        <h3 class="card__title">Know Someone’s On It</h3>
-        <p class="text-body">
-          We audit every vendor’s reports, including the ones we didn’t hire. Our monitoring flags broken forms,
-          tracking and campaigns, and every report shows what we caught and fixed.
-        </p>
-      </div>
-    </div>
-    <div style="margin-top: clamp(40px, 5vw, 56px)">
-      <a
-        class="home-hv-3"
-        href="https://calendly.com/chris_karasewich/discovery-call"
-        rel="noopener"
-        target="_blank"
-        style="
-          font-family: var(--font-body);
-          font-size: 16px;
-          font-weight: 700;
-          color: #1e2859;
-          border-bottom: 2px solid #f1600d;
-          padding-bottom: 2px;
-          line-height: 1.9;
-        "
-        >Want those answers? Book a call →</a
-      >
     </div>
   </div>
+  <div class="home-pf__view" tabindex="0" role="region" aria-label="Common marketing problems. Swipe or use the arrows to see more.">
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-growth-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">The Reports Look Great. Revenue Doesn’t.</h3>
+      <p class="text-body" style="line-height: 1.6">Every month your agencies send good news. Meanwhile, booked jobs and revenue look a lot like last year.</p>
+    </div>
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-invoice-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">You Know the Spend. Not What It Books.</h3>
+      <p class="text-body" style="line-height: 1.6">You know what goes out each month, and leads come in from all over. Nobody can tell you which channel turns into booked work.</p>
+    </div>
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-response-time-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">Marketing Only Comes Up When Something Breaks.</h3>
+      <p class="text-body" style="line-height: 1.6">A slow month. An event nobody promoted. A year-end bill from a vendor you forgot you were paying.</p>
+    </div>
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-megaphone-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">The Season Starts Before Your Campaign Does.</h3>
+      <p class="text-body" style="line-height: 1.6">Competitors are on Google, TV and radio. By the time your offer is ready, you’re already in the busy season.</p>
+    </div>
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-review-star-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">You Found the Bad Reviews Too Late.</h3>
+      <p class="text-body" style="line-height: 1.6">A few rough reviews sat on your Google profile for months, and nobody was asking happy customers for new ones.</p>
+    </div>
+    <div class="home-pf__card">
+      <img alt="" class="home-pf__icon" src="/assets/img/icons/pack/adeasy-icon-hard-hat-burnt.svg" width="56" height="56" />
+      <h3 class="card__title" style="margin: 0">Nobody’s Actually in Charge of It.</h3>
+      <p class="text-body" style="line-height: 1.6">You’re running crews, quotes and hiring. Marketing gets a look every few months, with no plan and no scoreboard.</p>
+    </div>
+    <div aria-hidden="true" style="flex: 0 0 1px"></div>
+  </div>
+  <div class="container" style="margin-top: clamp(40px, 5vw, 56px)">
+    <a
+      class="home-hv-3"
+      href="https://calendly.com/chris_karasewich/discovery-call"
+      rel="noopener"
+      target="_blank"
+      style="
+        font-family: var(--font-body);
+        font-size: 16px;
+        font-weight: 700;
+        color: #1e2859;
+        border-bottom: 2px solid #f1600d;
+        padding-bottom: 2px;
+        line-height: 1.9;
+      "
+      >Sound like your shop? Book a call →</a
+    >
+  </div>
 </section>
-<!-- /SECTION: Why owners hire us -->
-<!-- SECTION: How it works -->
-<section class="section--navy" id="how-it-works">
+<!-- /SECTION: Sound familiar -->
+<!-- SECTION: Your outsourced CMO -->
+<section class="section--navy" id="your-outsourced-cmo">
   <div class="container">
     <div class="section-label">
-      <span class="section-label__text--on-dark">02 · How It Works</span>
+      <span class="section-label__text--on-dark">02 · Your Outsourced CMO</span>
       <span class="section-label__rule--on-dark"></span>
     </div>
     <h2
       style="
-        --m-em: 14.27;
+        --m-em: 12.33;
         --m-off: 40px;
         --m-max: 32px;
         font-family: var(--font-display);
@@ -361,66 +352,115 @@
         line-height: 1.08;
         letter-spacing: 0.005em;
         color: #fcf2e6;
-        margin: 0 0 clamp(40px, 6vw, 64px);
+        margin: 0 0 24px;
       "
     >
-      Plan First.<br /><span style="color: #78bec4">Then We Build and Grow.</span>
+      Someone Senior Owns Your Marketing.<br /><span style="color: #78bec4">So You Don’t Have To.</span>
     </h2>
+    <p class="text-body--on-dark" style="font-size: 18px; line-height: 1.6; max-width: 760px; margin: 0 0 clamp(44px, 6vw, 64px)">
+      A good CMO does for your marketing what a good GM does for your operations. They set the plan, run the numbers
+      and hold the vendors to it. That’s the seat we fill, with a team behind us that builds and runs what the plan
+      calls for.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: clamp(40px, 5vw, 72px); align-items: flex-start">
+      <figure style="flex: 1 1 300px; max-width: 440px; margin: 0 auto">
+        <img
+          alt="Chris Karasewich of AdEasy with Jeromy Peel of Clean Line in the Clean Line shop"
+          class="img-crop-portrait"
+          src="/assets/img/clean-line-jeromy-chris.jpg"
+          style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 22px"
+        />
+        <figcaption
+          style="
+            font-family: var(--font-mono);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #d6dae8;
+            text-align: center;
+            margin-top: 14px;
+          "
+        >
+          Chris Karasewich and Jeromy Peel · Clean Line
+        </figcaption>
+      </figure>
+      <div
+        style="
+          flex: 2 1 520px;
+          min-width: 0;
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+          gap: clamp(32px, 4vw, 48px) clamp(32px, 4vw, 56px);
+        "
+      >
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <img alt="" src="/assets/img/icons/pack/adeasy-icon-phone-call-ice.svg" width="52" height="52" style="width: 52px; height: 52px" />
+          <h3 class="card__title" style="color: #fcf2e6; margin: 0">Know What’s Working.</h3>
+          <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">We track every call and form and count the real customers, not spam or duplicates. You see which channels bring in the work you want.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <img alt="" src="/assets/img/icons/pack/adeasy-icon-invoice-ice.svg" width="52" height="52" style="width: 52px; height: 52px" />
+          <h3 class="card__title" style="color: #fcf2e6; margin: 0">Know Where the Money Went.</h3>
+          <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">Once a month we sit down with you in person and go through the numbers, channel by channel, so no vendor bill is a surprise.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <img alt="" src="/assets/img/icons/pack/adeasy-icon-estimate-ice.svg" width="52" height="52" style="width: 52px; height: 52px" />
+          <h3 class="card__title" style="color: #fcf2e6; margin: 0">Know What’s Next.</h3>
+          <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">Your 12-Month Marketing Plan maps out the year with a budget by channel, so seasonal offers are ready before the season starts.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 14px">
+          <img alt="" src="/assets/img/icons/pack/adeasy-icon-home-check-ice.svg" width="52" height="52" style="width: 52px; height: 52px" />
+          <h3 class="card__title" style="color: #fcf2e6; margin: 0">Know Someone’s On It.</h3>
+          <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">We check your vendors’ reports, keep an eye on your Google profile and reviews, and get an alert when a form, listing or campaign breaks.</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-label" style="margin: clamp(56px, 7vw, 88px) 0 32px">
+      <span class="section-label__text--on-dark" style="color: #78bec4">A Year With Your CMO</span>
+      <span class="section-label__rule--on-dark"></span>
+    </div>
     <div
       style="
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-        gap: clamp(32px, 4vw, 52px);
+        gap: clamp(28px, 3vw, 40px);
       "
     >
-      <div class="numbered-row">
-        <div class="step__number" style="color: #f1600d">01</div>
-        <div style="min-width: 0">
-          <h3 class="card__title" style="color: #fcf2e6">Create a Plan</h3>
-          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-            We review your last 12 months, set up call and form tracking and build your 12-Month Marketing Plan.
-          </p>
-        </div>
+      <div style="border-top: 3px solid #f1600d; padding-top: 22px">
+        <div style="font-family: var(--font-display); font-size: 28px; line-height: 1.1; color: #fcf2e6; margin-bottom: 12px">Every Month</div>
+        <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">We meet in person and walk through your Monthly Marketing Report: what came in, what it cost and what we’re changing next.</p>
       </div>
-      <div class="numbered-row">
-        <div class="step__number" style="color: #f1600d">02</div>
-        <div style="min-width: 0">
-          <h3 class="card__title" style="color: #fcf2e6">Build the Foundation</h3>
-          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-            We build what the plan calls for, like a website, landing pages or photo and video, each with a clear scope
-            and price.
-          </p>
-        </div>
+      <div style="border-top: 3px solid #f1600d; padding-top: 22px">
+        <div style="font-family: var(--font-display); font-size: 28px; line-height: 1.1; color: #fcf2e6; margin-bottom: 12px">Every Quarter</div>
+        <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">A business review, plus a check of your website, tracking, listings and ads against the plan.</p>
       </div>
-      <div class="numbered-row">
-        <div class="step__number" style="color: #f1600d">03</div>
-        <div style="min-width: 0">
-          <h3 class="card__title" style="color: #fcf2e6">Grow the Shop</h3>
-          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-            We run the plan, add channels like Google Ads only where they’ll pay off and show you the results every
-            month.
-          </p>
-        </div>
+      <div style="border-top: 3px solid #f1600d; padding-top: 22px">
+        <div style="font-family: var(--font-display); font-size: 28px; line-height: 1.1; color: #fcf2e6; margin-bottom: 12px">Every Year</div>
+        <p class="text-body" style="line-height: 1.6; color: rgba(252, 242, 230, 0.85)">A new 12-Month Marketing Plan, built around the jobs you want more of and the crews you have to do them.</p>
       </div>
     </div>
-    <p
+    <div
       style="
-        font-family: var(--font-body);
-        font-size: 17px;
-        line-height: 1.6;
-        color: #fcf2e6;
-        margin: clamp(40px, 5vw, 56px) 0 0;
-        max-width: 760px;
-        border-left: 4px solid #78bec4;
-        padding-left: 22px;
+        margin-top: clamp(48px, 6vw, 72px);
+        background: rgba(252, 242, 230, 0.06);
+        border: 1px solid rgba(252, 242, 230, 0.18);
+        padding: clamp(28px, 3vw, 40px);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 28px 48px;
+        align-items: center;
+        justify-content: space-between;
       "
     >
-      Your leadership fee covers Phase 1. Nothing gets built until you’ve signed off on the plan.
-    </p>
-    <div style="margin-top: clamp(40px, 5vw, 56px)">
+      <p style="flex: 1 1 520px; min-width: 0; font-family: var(--font-body); font-size: 17px; line-height: 1.6; color: #fcf2e6; margin: 0">
+        <strong>The team behind your CMO</strong> runs the campaigns and builds the projects your plan calls for:
+        Google Ads, Meta Ads, Local SEO &amp; GBP, review generation, websites, and photo and video. How involved we get
+        depends on how much you want to hand off. We’ll recommend the right fit after we talk.
+      </p>
       <a
         class="home-hv-4"
-        href="/what-we-do#how-we-work"
+        href="/what-we-do"
         style="
           font-family: var(--font-body);
           font-size: 16px;
@@ -429,13 +469,14 @@
           border-bottom: 2px solid #f1600d;
           padding-bottom: 2px;
           line-height: 1.9;
+          white-space: nowrap;
         "
-        >See how each phase works →</a
+        >See What We Do →</a
       >
     </div>
   </div>
 </section>
-<!-- /SECTION: How it works -->
+<!-- /SECTION: Your outsourced CMO -->
 <!-- SECTION: The proof -->
 <section class="section--cream" id="the-proof">
   <div class="container">
@@ -583,270 +624,16 @@
   </div>
 </section>
 <!-- /SECTION: The proof -->
-<!-- SECTION: In their words -->
-<section class="section--navy" id="in-their-words">
+<!-- SECTION: How it works -->
+<section class="section--navy" id="how-it-works">
   <div class="container">
     <div class="section-label">
-      <span class="section-label__text--on-dark">04 · In Their Words</span>
-      <span class="section-label__rule--on-dark"></span>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: clamp(36px, 5vw, 72px); align-items: center">
-      <div style="flex: 1 1 380px; min-width: 0">
-        <h2
-          style="
-            --m-em: 11.5;
-            --m-off: 40px;
-            --m-max: 32px;
-            font-family: var(--font-display);
-            font-weight: 400;
-            font-size: clamp(32px, 4.2vw, 48px);
-            line-height: 1.08;
-            letter-spacing: 0.005em;
-            color: #fcf2e6;
-            margin: 0 0 18px;
-          "
-        >
-          Hear It From<br /><span style="color: #78bec4">Jeromy Peel.</span>
-        </h2>
-        <p
-          style="
-            font-family: var(--font-body);
-            font-size: 17px;
-            line-height: 1.65;
-            color: rgba(252, 242, 230, 0.85);
-            margin: 0 0 32px;
-            max-width: 560px;
-          "
-        >
-          Clean Line’s General Manager on what it’s like to have AdEasy leading the marketing.
-        </p>
-        <div style="border-left: 4px solid #4da4ac; padding-left: 22px">
-          <p
-            style="
-              font-family: var(--font-body);
-              font-style: italic;
-              font-size: clamp(18px, 1.7vw, 21px);
-              line-height: 1.5;
-              color: #fcf2e6;
-              margin: 0 0 12px;
-            "
-          >
-            “AdEasy has been a crucial partner in our growth. They keep the phone ringing.”
-          </p>
-          <div style="font-family: var(--font-body); font-weight: 700; font-size: 14px; color: #fcf2e6">
-            Jeromy Peel
-          </div>
-          <div
-            style="
-              font-family: var(--font-mono);
-              font-size: 12px;
-              font-weight: 700;
-              letter-spacing: 0.18em;
-              text-transform: uppercase;
-              color: #78bec4;
-            "
-          >
-            General Manager · Clean Line
-          </div>
-        </div>
-      </div>
-      <div style="flex: 1.3 1 480px; min-width: 0">
-        <div style="position: relative; padding: 56.25% 0 0; border-radius: 22px; overflow: hidden; background: #121836">
-          <a
-            class="video-facade video-facade--poster"
-            href="https://vimeo.com/549401295"
-            data-vimeo="549401295"
-            target="_blank"
-            rel="noopener"
-            aria-label="Play video: AdEasy x Clean Line testimonial with Jeromy Peel"
-            ><img
-              class="video-facade__poster"
-              src="https://i.vimeocdn.com/video/1200195867-0368930229a60d2feeb5aa91af33b3bfe130eb726822cc7ba6d01ea6175e7111-d_1280"
-              srcset="
-                https://i.vimeocdn.com/video/1200195867-0368930229a60d2feeb5aa91af33b3bfe130eb726822cc7ba6d01ea6175e7111-d_640   640w,
-                https://i.vimeocdn.com/video/1200195867-0368930229a60d2feeb5aa91af33b3bfe130eb726822cc7ba6d01ea6175e7111-d_1280 1280w
-              "
-              sizes="(max-width: 900px) 100vw, 680px"
-              width="1280"
-              height="720"
-              alt=""
-              loading="lazy"
-              decoding="async"
-            /><img src="/assets/img/icons/icon-play-orange.png" alt="" class="video-facade__icon" /><span
-              class="video-facade__title"
-              >AdEasy x Clean Line Testimonial</span
-            ></a
-          >
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- /SECTION: In their words -->
-<!-- SECTION: How we help -->
-<section class="section--cream" id="how-we-help">
-  <div class="container">
-    <div class="section-label">
-      <span class="section-label__text">05 · How We Help</span>
-      <span class="section-label__rule"></span>
-    </div>
-    <h2
-      style="
-        --m-em: 13.55;
-        --m-off: 40px;
-        --m-max: 32px;
-        font-family: var(--font-display);
-        font-weight: 400;
-        font-size: clamp(32px, 4.2vw, 48px);
-        line-height: 1.08;
-        letter-spacing: 0.005em;
-        color: #1e2859;
-        margin: 0 0 24px;
-      "
-    >
-      We Lead the Marketing.<br /><span style="color: #c44908">You Run the Business.</span>
-    </h2>
-    <p
-      style="
-        font-family: var(--font-body);
-        font-size: 17px;
-        line-height: 1.65;
-        color: #000000;
-        margin: 0 0 clamp(40px, 5vw, 72px);
-        max-width: 860px;
-      "
-    >
-      Every client starts with marketing leadership. Campaigns and builds get added only when the plan calls for them,
-      so you never pay for a package you don’t need.
-    </p>
-    <div
-      style="
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-        gap: 16px;
-        margin-bottom: clamp(40px, 5vw, 56px);
-      "
-    >
-      <div style="border: 1px solid rgba(30, 40, 89, 0.2); padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px)">
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #6e604a;
-            margin: 0 0 18px;
-          "
-        >
-          Base · Every Client
-        </div>
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(20px, 1.7vw, 23px);
-            line-height: 1.3;
-            color: #1e2859;
-            margin: 0 0 12px;
-          "
-        >
-          Marketing Leadership<br /><span style="color: #c44908">Always Included.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #000000; margin: 0">
-          Strategy, budget guidance, vendor report audits, call and form tracking, a Monthly Marketing Report and
-          regular leadership calls. One accountable partner for the whole marketing function.
-        </p>
-      </div>
-      <div style="border: 1px solid rgba(30, 40, 89, 0.2); padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px)">
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #6e604a;
-            margin: 0 0 18px;
-          "
-        >
-          Optional · Monthly
-        </div>
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(20px, 1.7vw, 23px);
-            line-height: 1.3;
-            color: #1e2859;
-            margin: 0 0 12px;
-          "
-        >
-          Campaigns We Run<br /><span style="color: #c44908">Where the Plan Needs Them.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #000000; margin: 0">
-          Google Ads, Meta Ads, Local SEO &amp; GBP, past-customer marketing, review generation and AI visibility. Added
-          when they’ll pay off, not to fill a package.
-        </p>
-      </div>
-      <div style="border: 1px solid rgba(30, 40, 89, 0.2); padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px)">
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #6e604a;
-            margin: 0 0 18px;
-          "
-        >
-          Optional · One-Time
-        </div>
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(20px, 1.7vw, 23px);
-            line-height: 1.3;
-            color: #1e2859;
-            margin: 0 0 12px;
-          "
-        >
-          Projects We Build<br /><span style="color: #c44908">Once, Done Right.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #000000; margin: 0">
-          Websites, photos and video, and an AI assistant for your office. We fix the leaks before we spend more on
-          ads.
-        </p>
-      </div>
-    </div>
-    <a
-      class="home-hv-3"
-      href="/what-we-do"
-      style="
-        font-family: var(--font-body);
-        font-size: 16px;
-        font-weight: 700;
-        color: #1e2859;
-        border-bottom: 2px solid #f1600d;
-        padding-bottom: 2px;
-      "
-      >See What We Do →</a
-    >
-  </div>
-</section>
-<!-- /SECTION: How we help -->
-<!-- SECTION: Leadership levels -->
-<section class="section--navy" id="leadership-levels">
-  <div class="container">
-    <div class="section-label">
-      <span class="section-label__text--on-dark">06 · Leadership Levels</span>
+      <span class="section-label__text--on-dark">04 · How It Works</span>
       <span class="section-label__rule--on-dark"></span>
     </div>
     <h2
       style="
-        --m-em: 10.45;
+        --m-em: 14.27;
         --m-off: 40px;
         --m-max: 32px;
         font-family: var(--font-display);
@@ -855,123 +642,66 @@
         line-height: 1.08;
         letter-spacing: 0.005em;
         color: #fcf2e6;
-        margin: 0 0 24px;
+        margin: 0 0 clamp(40px, 6vw, 64px);
       "
     >
-      Choose How Much<br /><span style="color: #78bec4">You Hand Off.</span>
+      Plan First.<br /><span style="color: #78bec4">Then We Build and Grow.</span>
     </h2>
-    <p class="section-intro" style="color: rgba(252, 242, 230, 0.85)">
-      Every level comes with the same monthly answer: what’s working, where the money went and what’s next. The level
-      decides how often we meet and how much you hand off. We recommend one based on how complex your business is, not
-      just its revenue.
-    </p>
     <div
       style="
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-        gap: clamp(32px, 4vw, 56px);
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+        gap: clamp(32px, 4vw, 52px);
       "
     >
-      <div class="list-row--on-dark">
-        <img
-          alt=""
-          height="56"
-          src="/assets/img/icons/pack/adeasy-icon-lightbulb-cream.svg"
-          style="display: block; height: 56px; width: auto; margin: 0 0 20px"
-          width="56"
-        />
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #d6dae8;
-            margin: 0 0 10px;
-          "
-        >
-          Level 01
+      <div class="numbered-row">
+        <div class="step__number" style="color: #f1600d">01</div>
+        <div style="min-width: 0">
+          <h3 class="card__title" style="color: #fcf2e6">Create a Plan</h3>
+          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
+            We review your last 12 months, set up call and form tracking and build your 12-Month Marketing Plan.
+          </p>
         </div>
-        <h3 class="card__title" style="color: #fcf2e6">Advisory</h3>
-        <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-          Strategic guidance and accountability when your team and vendors are mostly in place. We set the priorities,
-          guide the budget, check your vendors’ reports and meet with you every month.
-        </p>
       </div>
-      <div class="list-row--on-dark">
-        <img
-          alt=""
-          height="56"
-          src="/assets/img/icons/pack/adeasy-icon-booked-job-orange.svg"
-          style="display: block; height: 56px; width: auto; margin: 0 0 20px"
-          width="56"
-        />
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #d6dae8;
-            margin: 0 0 10px;
-          "
-        >
-          Level 02
+      <div class="numbered-row">
+        <div class="step__number" style="color: #f1600d">02</div>
+        <div style="min-width: 0">
+          <h3 class="card__title" style="color: #fcf2e6">Build the Foundation</h3>
+          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
+            We build what the plan calls for, like a website, landing pages or photo and video, each with a clear scope
+            and price.
+          </p>
         </div>
-        <h3 class="card__title" style="color: #fcf2e6">Managed</h3>
-        <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-          We actively lead your marketing plan. We manage your 12-Month Marketing Plan, run your vendors and campaigns,
-          and work with your team every two weeks.
-        </p>
       </div>
-      <div class="list-row--on-dark">
-        <img
-          alt=""
-          height="56"
-          src="/assets/img/icons/pack/adeasy-icon-home-check-teal.svg"
-          style="display: block; height: 56px; width: auto; margin: 0 0 20px"
-          width="56"
-        />
-        <div
-          style="
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #d6dae8;
-            margin: 0 0 10px;
-          "
-        >
-          Level 03
+      <div class="numbered-row">
+        <div class="step__number" style="color: #f1600d">03</div>
+        <div style="min-width: 0">
+          <h3 class="card__title" style="color: #fcf2e6">Grow the Shop</h3>
+          <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
+            We run the plan, add channels like Google Ads only where they’ll pay off and show you the results every
+            month.
+          </p>
         </div>
-        <h3 class="card__title" style="color: #fcf2e6">Executive</h3>
-        <p class="text-body" style="color: rgba(252, 242, 230, 0.85)">
-          Your outsourced CMO, on your leadership team. We meet every week, make the calls and move budget where it
-          works best, with direct oversight of your internal and outside marketing people.
-        </p>
       </div>
     </div>
     <p
       style="
         font-family: var(--font-body);
         font-size: 17px;
-        font-weight: 700;
         line-height: 1.6;
         color: #fcf2e6;
-        margin: clamp(32px, 4vw, 44px) 0 0;
+        margin: clamp(40px, 5vw, 56px) 0 0;
+        max-width: 760px;
+        border-left: 4px solid #78bec4;
+        padding-left: 22px;
       "
     >
-      Most growing shops start at Managed.
+      Your plan and tracking are live within 60 days of access, or your next month’s leadership fee is credited.
     </p>
-    <div style="margin-top: clamp(24px, 3vw, 32px)">
+    <div style="margin-top: clamp(40px, 5vw, 56px)">
       <a
         class="home-hv-4"
-        href="https://calendly.com/chris_karasewich/discovery-call"
-        rel="noopener"
-        target="_blank"
+        href="/what-we-do#how-we-work"
         style="
           font-family: var(--font-body);
           font-size: 16px;
@@ -981,260 +711,77 @@
           padding-bottom: 2px;
           line-height: 1.9;
         "
-        >Explore your options. Book a call →</a
+        >See how each phase works →</a
       >
     </div>
   </div>
 </section>
-<!-- /SECTION: Leadership levels -->
+<!-- /SECTION: How it works -->
 <!-- SECTION: Who we are -->
-<div
-  id="who-we-are"
-  style="
-    background: #fcf2e6;
-    border-top: 1px solid rgba(30, 40, 89, 0.12);
-    border-bottom: 1px solid rgba(30, 40, 89, 0.12);
-    padding: clamp(64px, 9vw, 110px) clamp(20px, 5vw, 60px);
-  "
->
-  <div
-    style="
-      max-width: 1440px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: clamp(36px, 5vw, 90px);
-      align-items: flex-start;
-    "
-  >
-    <div style="flex: 1 1 320px; min-width: 0; max-width: 500px; margin: 0 auto">
-      <img
-        alt="Chris Karasewich, founder and President of AdEasy"
-        class="img-crop-portrait img-headshot"
-        src="/assets/img/chris-karasewich-adeasy-headshot.jpg"
-        style="display: block; width: 100%; height: auto; border-radius: 18px; object-position: center 8% !important"
-      />
-      <p style="text-align: center; margin: 14px 0 0">
-        <a class="text-link-sm home-hv-3" href="/about">Learn more about AdEasy →</a>
-      </p>
-    </div>
-    <div style="flex: 1.6 1 520px; min-width: 0">
+<section class="section--cream" id="who-we-are">
+  <div class="container" style="display: flex; flex-wrap: wrap-reverse; gap: clamp(40px, 5vw, 72px); align-items: center">
+    <div style="flex: 2 1 560px; min-width: 0">
       <div class="section-label">
-        <span class="section-label__text">07 · Who We Are</span>
+        <span class="section-label__text">05 · Who We Are</span>
         <span class="section-label__rule"></span>
       </div>
       <h2
         style="
           --m-em: 10.31;
           --m-off: 40px;
-          --m-max: 30px;
+          --m-max: 32px;
           font-family: var(--font-display);
           font-weight: 400;
-          font-size: clamp(30px, 3.6vw, 44px);
+          font-size: clamp(32px, 4.2vw, 48px);
           line-height: 1.08;
           letter-spacing: 0.005em;
           color: #1e2859;
-          margin: 0 0 14px;
+          margin: 0 0 24px;
         "
       >
         Built on Job Sites.<br /><span style="color: #c44908">Proven in Growth.</span>
       </h2>
+      <p class="text-lead" style="line-height: 1.6; margin: 0 0 18px; max-width: 680px">
+        Chris Karasewich spent over ten years on his dad’s construction crews, building homes by hand. He went on to
+        earn a Bachelor of Commerce Honours, served as Chief of Staff to the CRO at Taiv while it grew from 20 to 90
+        people, and founded AdEasy in 2013.
+      </p>
       <p
         style="
           font-family: var(--font-body);
-          font-size: clamp(17px, 1.5vw, 20px);
+          font-size: 18px;
           font-weight: 700;
-          line-height: 1.4;
+          line-height: 1.6;
           color: #1e2859;
-          margin: 0 0 clamp(36px, 4vw, 52px);
+          margin: 0 0 32px;
+          max-width: 680px;
         "
       >
-        Marketing leadership from someone who has built homes, helped scale a $30M company and run his own businesses.
+        The first conversation at AdEasy is with Chris. So is the last one.
       </p>
-      <div class="kicker">About Our Founder</div>
-      <div style="max-width: 860px">
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.85; color: #000000; margin: 0 0 26px">
-          Chris Karasewich is the founder and President of AdEasy. He works with growing home-service brands across
-          Canada and the U.S. as their outsourced CMO. He sets the marketing plan, builds the systems that support
-          growth and meets with owners in person to go over the numbers.
-        </p>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.85; color: #000000; margin: 0 0 26px">
-          He grew up in construction. Chris spent over ten years as a labourer on his dad’s crews, building homes by
-          hand. He speaks the language of the trades and knows how these businesses run day to day.
-        </p>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.85; color: #000000; margin: 0 0 26px">
-          He went on to earn a Bachelor of Commerce Honours from the University of Manitoba. He also served 18 months as
-          Chief of Staff to the CRO at Taiv, while the company grew from 20 to 90 employees and more than tripled
-          revenue. He founded AdEasy in 2013 and has owned and run several other businesses along the way. He learned
-          business by working through the problems that come with growth.
-        </p>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.85; color: #000000; margin: 0">
-          His goal for every client is the same: marketing that an owner can tie straight to booked jobs and revenue.
-        </p>
-        <p
-          style="
-            font-family: var(--font-body);
-            font-size: 18px;
-            font-weight: 700;
-            line-height: 1.6;
-            color: #1e2859;
-            margin: 26px 0 0;
-          "
-        >
-          The first conversation at AdEasy is with Chris. So is the last one.
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
-<!-- /SECTION: Who we are -->
-<!-- SECTION: How we work with you -->
-<div class="section--navy" id="how-we-work-with-you">
-  <div class="container">
-    <div class="section-label">
-      <span class="section-label__text--on-dark">08 · How We Work With You</span>
-      <span class="section-label__rule--on-dark"></span>
-    </div>
-    <h2
-      style="
-        --m-em: 10.046;
-        --m-off: 40px;
-        --m-max: 32px;
-        font-family: var(--font-display);
-        font-weight: 400;
-        font-size: clamp(32px, 4.2vw, 48px);
-        line-height: 1.08;
-        letter-spacing: 0.005em;
-        color: #fcf2e6;
-        margin: 0 0 clamp(40px, 6vw, 80px);
-      "
-    >
-      Straight Answers.<br /><span style="color: #78bec4">Clear Ownership.</span>
-    </h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px">
-      <div
-        style="
-          background: #1e2850;
-          border: 1px solid rgba(214, 218, 232, 0.55);
-          padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px);
-        "
-      >
-        <img alt="" src="/assets/img/icons/how-analysis.png" style="display: block; height: 72px; width: auto" />
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(17px, 1.4vw, 20px);
-            line-height: 1.45;
-            white-space: nowrap;
-            color: #fcf2e6;
-            margin: 26px 0 clamp(28px, 3vw, 44px);
-          "
-        >
-          Executive Analysis<br /><span style="color: #78bec4">Not a Sales Pitch.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #fcf2e6; margin: 0">
-          Show us your current marketing strategy. We’ll tell you what’s working, what’s missing, and where we see
-          opportunities. If we’re not the right partner, we’ll tell you that too.
-        </p>
-      </div>
-      <div
-        style="
-          background: #1e2850;
-          border: 1px solid rgba(214, 218, 232, 0.55);
-          padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px);
-        "
-      >
-        <img alt="" src="/assets/img/icons/how-communication.png" style="display: block; height: 72px; width: auto" />
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(17px, 1.4vw, 20px);
-            line-height: 1.45;
-            white-space: nowrap;
-            color: #fcf2e6;
-            margin: 26px 0 clamp(28px, 3vw, 44px);
-          "
-        >
-          Clear Communication<br /><span style="color: #78bec4">A Partner You Can Rely On.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #fcf2e6; margin: 0">
-          We lead the plan, coordinate your vendors and keep the work moving, so you’re not chasing it. You’ll know what
-          we’re doing, when it will be delivered and who’s responsible.
-        </p>
-      </div>
-      <div
-        style="
-          background: #1e2850;
-          border: 1px solid rgba(214, 218, 232, 0.55);
-          padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px);
-        "
-      >
-        <img alt="" src="/assets/img/icons/how-reporting.png" style="display: block; height: 72px; width: auto" />
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(17px, 1.4vw, 20px);
-            line-height: 1.45;
-            white-space: nowrap;
-            color: #fcf2e6;
-            margin: 26px 0 clamp(28px, 3vw, 44px);
-          "
-        >
-          A Monthly Report<br /><span style="color: #78bec4">You’ll Actually Read.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #fcf2e6; margin: 0">
-          Every client gets a Monthly Marketing Report, and we walk you through it in person and make decisions
-          together. We count real customers, not spam or duplicates, and every report shows what we caught and fixed.
-        </p>
-      </div>
-      <div
-        style="
-          background: #1e2850;
-          border: 1px solid rgba(214, 218, 232, 0.55);
-          padding: clamp(28px, 3vw, 44px) 32px clamp(36px, 4vw, 56px);
-        "
-      >
-        <img alt="" src="/assets/img/icons/how-strategy.png" style="display: block; height: 72px; width: auto" />
-        <h3
-          style="
-            font-family: var(--font-body);
-            font-weight: 700;
-            font-size: clamp(17px, 1.4vw, 20px);
-            line-height: 1.45;
-            white-space: nowrap;
-            color: #fcf2e6;
-            margin: 26px 0 clamp(28px, 3vw, 44px);
-          "
-        >
-          A Plan You Can<br /><span style="color: #78bec4">Hold Us To.</span>
-        </h3>
-        <p style="font-family: var(--font-body); font-size: 16px; line-height: 1.9; color: #fcf2e6; margin: 0">
-          Your 12-Month Marketing Plan shows what gets built next, who owns it, what it costs and what success looks
-          like. Your plan and tracking are live within 60 days, or your next month’s leadership fee is credited.
-        </p>
-      </div>
-    </div>
-    <div style="margin-top: clamp(40px, 5vw, 56px)">
       <a
-        class="home-hv-4"
-        href="https://calendly.com/chris_karasewich/discovery-call"
-        rel="noopener"
-        target="_blank"
+        class="home-hv-3"
+        href="/about"
         style="
           font-family: var(--font-body);
           font-size: 16px;
           font-weight: 700;
-          color: #fcf2e6;
+          color: #1e2859;
           border-bottom: 2px solid #f1600d;
           padding-bottom: 2px;
           line-height: 1.9;
         "
-        >Get a straight read on your marketing. Book a call →</a
+        >Learn more about AdEasy →</a
       >
     </div>
+    <div style="flex: 1 1 280px; min-width: 0; max-width: 400px; margin: 0 auto">
+      <img
+        alt="Chris Karasewich, founder and President of AdEasy"
+        class="img-crop-portrait img-headshot"
+        src="/assets/img/chris-karasewich-adeasy-headshot.jpg"
+        style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px; object-position: center 8% !important"
+      />
+    </div>
   </div>
-</div>
-<!-- /SECTION: How we work with you -->
+</section>
+<!-- /SECTION: Who we are -->

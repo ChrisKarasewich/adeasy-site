@@ -370,4 +370,26 @@
       a.replaceWith(f);
     });
   });
+
+  /* ---- Homepage pain cards: the arrows scroll one card at a time and grey out at either end ---- */
+  document.querySelectorAll(".home-pf").forEach(function (sec) {
+    var view = sec.querySelector(".home-pf__view");
+    var btns = sec.querySelectorAll(".home-pf__arrow");
+    if (!view || !btns.length) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function sync() {
+      btns[0].disabled = view.scrollLeft <= 4;
+      btns[1].disabled = view.scrollLeft + view.clientWidth >= view.scrollWidth - 4;
+    }
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var card = view.querySelector(".home-pf__card");
+        var step = card ? card.offsetWidth + 24 : 324;
+        view.scrollBy({ left: Number(b.getAttribute("data-pf")) * step, behavior: reduce ? "auto" : "smooth" });
+      });
+    });
+    view.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  });
 })();

@@ -4141,5 +4141,35 @@
   "fallback": "blog-marketing-channels.jpg",
   "d": 1040,
   "m": 371
+ },
+ "icons/pack/adeasy-icon-estimate-ice.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-growth-burnt.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-hard-hat-burnt.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-home-check-ice.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-invoice-burnt.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-invoice-ice.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-megaphone-burnt.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-phone-call-ice.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-response-time-burnt.svg": {
+  "svg": true
+ },
+ "icons/pack/adeasy-icon-review-star-burnt.svg": {
+  "svg": true
  }
 }

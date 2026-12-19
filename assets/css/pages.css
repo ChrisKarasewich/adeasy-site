@@ -241,6 +241,123 @@
   outline-offset: 2px;
 }
 
+/* Hero H1 (Dec 2026): sized to the copy column so it stays on exactly two lines on desktop.
+   On phones two lines would be about 19px, so it wraps at 34px instead. */
+.home-hero-h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: min(56px, calc(100cqi / 18.7));
+  line-height: 1.1;
+  letter-spacing: 0.005em;
+  color: #fcf2e6;
+  margin: 0 0 28px;
+}
+.home-hero-h1 span {
+  display: block;
+  white-space: nowrap;
+}
+@media (max-width: 520px) {
+  .home-hero-h1 {
+    font-size: 34px;
+  }
+  .home-hero-h1 span {
+    white-space: normal;
+  }
+}
+/* 01 Sound Familiar?: pain cards that stay still until the visitor acts. Arrows on desktop,
+   swipe with snap on phones (site.js wires the arrows). */
+.home-pf {
+  padding-left: 0;
+  padding-right: 0;
+}
+.home-pf > .container {
+  padding: 0 clamp(20px, 5vw, 60px);
+}
+.home-pf__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 0 clamp(36px, 4vw, 48px);
+}
+.home-pf__arrows {
+  display: flex;
+  gap: 12px;
+}
+.home-pf__arrow {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #1e2859;
+  border: 2px solid #1e2859;
+  border-radius: 2px;
+  cursor: pointer;
+  padding: 0;
+  transition: background 120ms;
+}
+.home-pf__arrow:hover:not(:disabled) {
+  background: #1e2859;
+  color: #fcf2e6;
+}
+.home-pf__arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.home-pf__view {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: clamp(20px, 5vw, 60px);
+  padding: 4px clamp(20px, 5vw, 60px) 12px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  outline: none;
+}
+@media (min-width: 1440px) {
+  .home-pf__view {
+    padding-left: calc((100vw - 1440px) / 2 + 60px);
+    scroll-padding-left: calc((100vw - 1440px) / 2 + 60px);
+  }
+}
+.home-pf__view::-webkit-scrollbar {
+  display: none;
+}
+.home-pf__view:focus-visible {
+  box-shadow: inset 0 0 0 2px #4da4ac;
+}
+.home-pf__card {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+  width: 300px;
+  min-height: 400px;
+  box-sizing: border-box;
+  background: var(--cream-050);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.home-pf__icon {
+  width: 56px;
+  height: 56px;
+}
+@media (max-width: 760px) {
+  .home-pf__card {
+    width: 280px;
+    min-height: 0;
+  }
+  .home-pf__arrows {
+    display: none;
+  }
+}
+
 /* ==== Page: /what-we-do ==== */
 .svc-hv-1:hover {
   background: #fcf2e6 !important;
