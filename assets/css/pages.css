@@ -241,8 +241,7 @@
   outline-offset: 2px;
 }
 
-/* Hero H1 (Dec 2026): sized to the copy column so it stays on exactly two lines on desktop.
-   On phones two lines would be about 19px, so it wraps at 34px instead. */
+/* Hero H1 (Dec 2026): sized to the copy column so it stays on exactly two lines on desktop. */
 .home-hero-h1 {
   font-family: var(--font-display);
   font-weight: 400;
@@ -256,13 +255,27 @@
   display: block;
   white-space: nowrap;
 }
-@media (max-width: 520px) {
+/* When two lines would drop below 34px (copy column under 636px), it wraps at 34px instead. */
+@container (max-width: 636px) {
   .home-hero-h1 {
     font-size: 34px;
   }
   .home-hero-h1 span {
     white-space: normal;
   }
+}
+/* Homepage title scale (Dec 2026): the hero H1 stays on two lines, so every section title sits below
+   it at every width. Section H2s clamp(28px, 2.5vw, 38px), Client Results clamp(30px, 2.6vw, 40px).
+   The shared closing band and News strip follow the same H2 size on the homepage only. */
+body:has(#sound-familiar) #free-assessment h2,
+body:has(#sound-familiar) #latest-posts h2 {
+  font-size: clamp(28px, 2.5vw, 38px) !important;
+  text-wrap: balance;
+}
+/* Each coloured second line wraps on its own, balanced, so a long line never leaves one word alone. */
+body:has(#sound-familiar) main h2 span[style*="color"] {
+  display: block;
+  text-wrap: balance;
 }
 /* 01 Sound Familiar?: pain cards that stay still until the visitor acts. Arrows on desktop,
    swipe with snap on phones (site.js wires the arrows). */
