@@ -266,13 +266,6 @@
 }
 /* 01 Sound Familiar?: pain cards that stay still until the visitor acts. Arrows on desktop,
    swipe with snap on phones (site.js wires the arrows). */
-.home-pf {
-  padding-left: 0;
-  padding-right: 0;
-}
-.home-pf > .container {
-  padding: 0 clamp(20px, 5vw, 60px);
-}
 .home-pf__head {
   display: flex;
   flex-wrap: wrap;
@@ -307,22 +300,20 @@
   opacity: 0.3;
   cursor: default;
 }
+/* The card row runs edge to edge (negative margins cancel the section's side padding), and its left
+   padding puts the first card exactly on the text's left edge at every screen width. */
 .home-pf__view {
+  --pf-gutter: clamp(20px, 5vw, 60px);
   display: flex;
   gap: 24px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-padding-left: clamp(20px, 5vw, 60px);
-  padding: 4px clamp(20px, 5vw, 60px) 12px;
+  margin: 0 calc(-1 * var(--pf-gutter));
+  padding: 4px var(--pf-gutter) 12px calc(var(--pf-gutter) + max(0px, (100% - 1440px) / 2));
+  scroll-padding-left: calc(var(--pf-gutter) + max(0px, (100% - 2 * var(--pf-gutter) - 1440px) / 2));
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
   outline: none;
-}
-@media (min-width: 1440px) {
-  .home-pf__view {
-    padding-left: calc((100vw - 1440px) / 2 + 60px);
-    scroll-padding-left: calc((100vw - 1440px) / 2 + 60px);
-  }
 }
 .home-pf__view::-webkit-scrollbar {
   display: none;
