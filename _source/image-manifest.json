@@ -29,6 +29,10 @@
   "d": 144,
   "m": 144
  },
+ "adeasy-logo.svg": {
+  "svg": true,
+  "fallback": "adeasy-logo.svg"
+ },
  "adeasy-logo-nav.png": {
   "w": 320,
   "h": 80,

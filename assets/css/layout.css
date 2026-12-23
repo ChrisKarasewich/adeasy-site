@@ -124,8 +124,11 @@ a:hover {
 .nav-desktop {
   display: flex;
   align-items: center;
-  gap: clamp(14px, 2vw, 28px);
+  gap: 4px;
   flex-wrap: wrap;
+}
+.nav-desktop .btn-book {
+  margin-left: 12px;
 }
 .nav-item {
   position: relative;
@@ -137,22 +140,31 @@ a:hover {
   font-family: var(--font-body);
   font-size: 14px;
   font-weight: 400;
-  color: #6e604a;
-  padding: 6px 0;
+  color: var(--navy-700);
+  padding: 8px 12px 6px;
   border-bottom: 2px solid transparent;
-  transition: border-color 120ms ease;
+  border-radius: 2px;
+  transition:
+    background 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
 }
-.nav-link:hover,
 .nav-link[aria-current="page"],
 .nav-link.is-active {
   border-bottom-color: var(--teal-500);
-  color: var(--navy-700);
+}
+/* Hover: navy box, cream text. The parent stays navy while its dropdown is open. */
+.nav-item:hover .nav-link,
+.nav-link:focus-visible {
+  background: var(--navy-700);
+  border-bottom-color: var(--navy-700);
+  color: var(--cream-100);
 }
 .nav-dd {
   display: none;
   position: absolute;
   top: 100%;
-  left: -18px;
+  left: 0;
   padding-top: 10px;
   z-index: 60;
 }
@@ -173,12 +185,13 @@ a:hover {
   white-space: nowrap;
   font-family: var(--font-body);
   font-size: 14px;
-  color: #6e604a;
-  padding: 10px 18px;
-}
-.nav-dd__link:hover {
-  background: #f7e4ce;
   color: var(--navy-700);
+  padding: 10px 12px;
+}
+.nav-dd__link:hover,
+.nav-dd__link:focus-visible {
+  background: var(--navy-700);
+  color: var(--cream-100);
 }
 
 .btn-book {
@@ -211,7 +224,7 @@ a:hover {
   background: transparent;
   border: none;
   border-radius: 2px;
-  color: #6e604a;
+  color: var(--navy-700);
   cursor: pointer;
 }
 .nav-toggle:focus-visible {
@@ -227,7 +240,7 @@ a:hover {
   display: block;
   width: 20px;
   height: 2px;
-  background: #6e604a;
+  background: var(--navy-700);
   transition:
     transform 160ms ease,
     opacity 160ms ease;
@@ -265,7 +278,7 @@ a:hover {
   text-align: left;
   font-family: var(--font-body);
   font-size: 17px;
-  color: #6e604a;
+  color: var(--navy-700);
 }
 .nav-mobile__group:hover {
   color: var(--orange-800);
@@ -296,14 +309,14 @@ a:hover {
   display: block;
   font-family: var(--font-body);
   font-size: 15px;
-  color: #6e604a;
+  color: var(--navy-700);
   padding: 10px 0 10px 18px;
 }
 .nav-mobile__link {
   display: block;
   font-family: var(--font-body);
   font-size: 17px;
-  color: #6e604a;
+  color: var(--navy-700);
   padding: 14px 0;
   border-bottom: 1px solid rgba(30, 40, 89, 0.08);
 }
